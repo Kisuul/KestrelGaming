@@ -25,6 +25,7 @@ a 48 kHz sample clock.
 | At $O$, feed $(0,0,2,0,0,0,0,0)$ Pa. Check one block and several partitions. | The Fast maximum is 0.0006666111142 Pa² at exclusive frontier $O+3$. The Fast end is 0.0006660558363 Pa² at $O+8$. |
 | Process a nonzero warm-up block before a silent measured interval. | The measured interval has zero Leq power and a decaying time-weighted state. Start a fresh epoch to clear this history. |
 | Process all source positions with an explicit detector reset between adjacent blocks. | Aggregate compatible pressure energy over the full positions. Retain block maxima. The interval-wide time-weighted maximum has no single continuous history. |
+| Start both states at zero. At 48 kHz with Z weighting, feed one sample of $2^{-1074}$ Pa. | Fast and Slow round to zero RMS and give minus infinity dB. The exact Leq mean square is $2^{-2148}$ Pa², giving about −6372.145 dB for the measured frame. |
 
 ## Frequency weighting
 

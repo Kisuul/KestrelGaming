@@ -8,7 +8,7 @@ evidence: observed
 author: Kestrel
 created: 2026-11-28
 updated: 2026-11-28
-sources: "Audio branch at 17291cb1f586b8a92cbc88640e2a2e6bf1c8bde3, Skill 52 research from merged PR #56, and executed pressure, weighting, coverage, and timing checks."
+sources: "Skill 52 research from merged PR #56, executed pressure and weighting checks, Gauge review of PR #76, and audio base b6b06df163957f2fb11aa0d58b9b878ab01b6e10 with Skill 51 merged."
 ---
 
 # SPL metering skill #52 implementation and review
@@ -44,6 +44,11 @@ and Slow maxima retain their exact sample-ready frontiers.
   input. The 48 kHz example's 257-point sweep from 20 Hz to
   4 kHz gives maximum analog-response differences of
   0.037733 dB for A and 0.039851 dB for C when rounded up.
+- Gauge observed a numerical floor in the binary64 Fast
+  and Slow states. A local Z-weighted, 48 kHz replay
+  reproduced zero detector states from one $2^{-1074}$ Pa
+  sample. The measured Leq power remained $2^{-2148}$ Pa².
+  [Gauge review](https://github.com/Kisuul/KestrelGaming/pull/76#pullrequestreview-6100446024)
 
 ## Next action
 

@@ -97,6 +97,12 @@ warm-up separately from the requested integration window.
 [Envelope state convention](../../audio-envelope-dynamics/references/ENVELOPE_DYNAMICS_CONTRACT.md) ·
 [NTi Fast maximum and Leq](https://www.nti-audio.com/en/support/know-how/what-are-laeq-and-lafmax)
 
+The binary64 detector has a numerical floor. A sufficiently
+small nonzero weighted pressure can produce a zero RMS
+state and minus infinity dB. Check the weighted samples or
+linear exposure to establish measured silence.
+[Fast and Slow fixtures](../../../tests/fixtures/AUDIO_SPL_METERING_GOLDENS.md#fast-and-slow)
+
 The state after sample $n$ is ready at exclusive frontier
 $n+1$. Find the greatest state over the requested interval
 at sample resolution. Keep the earliest frontier for equal
