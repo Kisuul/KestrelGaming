@@ -11,6 +11,7 @@
 | [Mathematics package completion](handoffs/2026-11-03-math-package-completion-r02.md) | Active | Six completed procedures, fixture repairs, evaluation protocol, exact local evidence and remaining limits |
 | [Audio curriculum status](handoffs/2026-11-17-audio-curriculum-status-r01.md) | Active | Accepted inventory, pending modules, next skill, and the owner merge gate |
 | [SPL metering skill #52 research](handoffs/2026-11-26-audio-spl-metering-research-r01.md) | Active | Calibrated pressure, Leq energy aggregation, and Fast/Slow time weighting |
+| [SPL metering skill #52 implementation and review](handoffs/2026-11-28-audio-spl-metering-implementation-r01.md) | Active | Calibrated exposure, measurement coverage, detector ready times, and checked A/C response |
 | [Microphone calibration skill #53 research](handoffs/2026-11-26-audio-microphone-calibration-research-r01.md) | Active | Reference level, chain gain, field response and uncertainty |
 | [Impulse response skill #54 research](handoffs/2026-11-26-audio-impulse-response-research-r01.md) | Active | Linear support, deconvolution, spectral nulls and wrapped echoes |
 | [Room acoustics skill #55 research](handoffs/2026-11-26-audio-room-acoustics-research-r01.md) | Active | Decay fit ranges, usable tail, noise-floor bias and clarity |
