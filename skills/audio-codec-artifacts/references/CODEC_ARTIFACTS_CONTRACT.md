@@ -98,13 +98,24 @@ bounds with each result.
 
 Use identical windows, FFT sizes, sample rates, and one-sided
 PSD conventions. Integrate bin power as density times bin
-width. The reference selects exact bin centers in the
-half-open band $[f_0,f_1)$. A band ending at Nyquist includes
-the Nyquist bin if present. An empty bin set has unavailable
-power. Report both band powers and $10\log_{10}(P_y/P_x)$
-when $P_x$ is positive. Treat values near the DFT numerical
-floor with the accuracy of that estimate.
-[PSD calibration](../../audio-power-spectral-density/references/PSD_CALIBRATION.md)
+width. Form the windowed samples $z_n=w_n x_n$ first.
+Normalize the power of both records with the same window
+energy $E_w=\sum_n w_n^2$. Use exact arithmetic for the
+window products and power sums in the offline reference.
+
+Select exact bin centers in the half-open band $[f_0,f_1)$.
+A band ending at Nyquist includes the Nyquist bin if
+present. An empty bin set has unavailable power. For
+selected bins, sum $m_k|Z_k|^2/(N_{\mathrm{FFT}} E_w)$,
+where $Z_k$ is the windowed DFT and $m_k$ is one at DC and
+Nyquist and two elsewhere. For all bins, use the equivalent
+Parseval result $\sum_n z_n^2/E_w$. The partial-band DFT
+uses binary64 roots with exact sums of their represented
+values. Root accuracy limits small spectral terms near
+cancellation. Report both band powers and
+$10\log_{10}(P_y/P_x)$ when $P_x$ is positive.
+[PSD calibration](../../audio-power-spectral-density/references/PSD_CALIBRATION.md) ·
+[DFT conventions](../../audio-phase-coherence/references/PHASE_COHERENCE_CONTRACT.md)
 
 ## Attribution
 
@@ -129,7 +140,7 @@ on a complete paired window. Each capture accepts up to eight
 channels and 1,024 frames. Each comparison selects one channel
 pair. Full decode counts are metadata and can exceed the
 window limit. The reference uses exact frame positions and
-residual powers from the supplied values. Its band powers
-use the shared binary64 DFT. Keep the oscilloscope, dropout,
-RMS, timebase, and PSD script directories on the import path.
+residual powers from the supplied values. Keep the
+oscilloscope, dropout, RMS, timebase, phase coherence, and
+PSD script directories on the import path.
 [Fixture values](../../../tests/fixtures/AUDIO_CODEC_ARTIFACTS_GOLDENS.md)

@@ -20,6 +20,17 @@ later than the source.
 | Use $(1/4,1/2,3/4,1)$ and $(1/2,1/4,1,3/4)$ with window weights $(1,0,1/2,0)$. Integrate DC through Nyquist. | The paired powers are $13/80$ and $2/5$. The window energy is $5/4$ for both signals. |
 | Map 312 samples from 48 kHz to 44.1 kHz. | The position is $5733/20$ samples. The integer pairing reference requires an explicit grid mapping. |
 
+## Window scaling fixtures
+
+Use 48 kHz. Use an unpadded DFT for each case.
+
+| Probe | Expected evidence |
+| --- | --- |
+| Compare $(2^{600},1)$ and $(0,1)$ with weights $(0,1)$. | Both weighted records equal $(0,1)$. The full-band powers are 1 and 1. DC and Nyquist each contribute $1/2$ to both. The change is 0 dB in all three bands. |
+| Compare $(2^{600},1)$ on both sides with weights $(2^{-600},1)$. | Both weighted records equal $(1,1)$. The full-band and DC powers equal $2/(1+2^{-1200})$ on both sides, with 0 dB change. The Nyquist powers are zero. |
+| Use a constant two-frame signal of amplitude $a$ on both sides and weights $(a,a)$. Run with $a=2^{800}$ and $a=2^{-800}$. | Both DC powers equal $a^2$. The products $a^2$ can exceed the exponent range of binary64, and the comparison still gives 0 dB. |
+| Compare $(2^{600},1,-2^{600},0)$ and $(0,1,0,0)$ with unit weights. | DC retains the unit contribution after the large terms cancel. Both DC powers are $1/16$ and the change is 0 dB. |
+
 ## Codec timing fixtures
 
 The synthetic tests use the timing below and small PCM windows.

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from fractions import Fraction
-from math import fsum, isfinite, log, log1p, log10
+from math import isfinite, log, log1p, log10
 from typing import Sequence
 
 from reference_dropout_detection import FrameInterval
@@ -18,7 +18,8 @@ from reference_oscilloscope import (
     _check_integer,
     _freeze_planes,
 )
-from reference_psd import MAX_REFERENCE_NFFT, periodogram
+from reference_phase_coherence import _dft_bin, _negative_root
+from reference_psd import MAX_REFERENCE_NFFT
 
 
 def _overlap(first: FrameInterval, second: FrameInterval) -> FrameInterval | None:
@@ -284,16 +285,25 @@ class BandMeasurement:
 
 
 def _band_power(
-    samples: tuple[PCMSample, ...], weights: list[float], fft_size: int, bins: tuple[int, ...],
+    samples: tuple[PCMSample, ...], weights: tuple[Fraction, ...], window_energy: Fraction,
+    fft_size: int, bins: tuple[int, ...],
 ) -> Fraction:
-    # Integrate per cycles-per-sample. The rate cancels between PSD and bin width.
-    # Scale PCM before the bounded DFT to keep the output square in range.
-    peak = max(map(abs, samples))
-    if peak == 0:
+    # Keep products and power in range even when PCM and window scales differ.
+    weighted = tuple(Fraction(sample) * weight for sample, weight in zip(samples, weights))
+    if len(bins) == fft_size // 2 + 1:
+        return sum(value**2 for value in weighted) / window_energy
+    if not any(weighted):
         return Fraction(0)
-    normalized = [value / peak for value in samples]
-    _, density = periodogram(normalized, weights, 1.0, nfft=fft_size)
-    return Fraction(fsum(density[index] for index in bins) / fft_size) * Fraction(peak)**2
+
+    roots = tuple(_negative_root(turn, fft_size) for turn in range(fft_size))
+    spectrum_power = Fraction(0)
+    for index in bins:
+        bin_roots = tuple(roots[(index * frame) % fft_size] for frame in range(len(weighted)))
+        real, imaginary = _dft_bin(weighted, bin_roots)
+        multiplier = 1 if index == 0 or 2 * index == fft_size else 2
+        spectrum_power += multiplier * (real**2 + imaginary**2)
+    # Sample rate cancels between density normalization and bin width.
+    return spectrum_power / (fft_size * window_energy)
 
 
 def measure_band_power(
@@ -316,13 +326,13 @@ def measure_band_power(
     size = support.frames
     if size < 2:
         raise ValueError("band measurement requires at least two paired frames")
-    (weights,) = _freeze_planes((window,), 1, MAX_HISTORY_FRAMES)
-    if len(weights) != size:
+    (window_values,) = _freeze_planes((window,), 1, MAX_HISTORY_FRAMES)
+    if len(window_values) != size:
         raise ValueError("the same window must cover the full paired interval")
-    peak = max(map(abs, weights))
-    if peak == 0:
+    weights = tuple(map(Fraction, window_values))
+    window_energy = sum(weight**2 for weight in weights)
+    if not window_energy:
         raise ValueError("window weights must have nonzero energy")
-    weight_vector = [value / peak for value in weights]
     fft_size = size if nfft is None else nfft
     _check_integer(fft_size, "FFT size", size, MAX_REFERENCE_NFFT)
     spacing = rate / fft_size
@@ -332,6 +342,6 @@ def measure_band_power(
     )
     return BandMeasurement(
         support, _shift(support, pair.delay_samples), (low, high), fft_size, bins,
-        _band_power(reference, weight_vector, fft_size, bins) if bins else None,
-        _band_power(decoded, weight_vector, fft_size, bins) if bins else None,
+        _band_power(reference, weights, window_energy, fft_size, bins) if bins else None,
+        _band_power(decoded, weights, window_energy, fft_size, bins) if bins else None,
     )

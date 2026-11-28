@@ -10,7 +10,8 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 for skill in (
     "audio-codec-artifacts", "audio-cross-correlation", "audio-dropout-detection", "audio-oscilloscope",
-    "audio-power-spectral-density", "audio-rms-crest-factor", "audio-stereo-correlation", "audio-timebase-sync",
+    "audio-phase-coherence", "audio-power-spectral-density", "audio-rms-crest-factor",
+    "audio-stereo-correlation", "audio-timebase-sync",
 ):
     sys.path.insert(0, str(ROOT / "skills" / skill / "scripts"))
 
@@ -343,6 +344,47 @@ class BandTests(unittest.TestCase):
             self.assertEqual(result.bin_indices, (0,))
             self.assertEqual(result.reference_power, F(amplitude)**2)
             self.assertEqual(result.change_db, 0)
+
+    def test_zero_window_weight_masks_large_input_before_band_power(self):
+        pair = paired((2.0**600, 1.0), (0.0, 1.0))
+        for band, bins, expected in (
+            ((0, 24000), (0, 1), F(1)),
+            ((0, 12000), (0,), F(1, 2)),
+            ((12000, 24000), (1,), F(1, 2)),
+        ):
+            with self.subTest(band=band):
+                result = measure_band_power(pair, band_hz=band, window=(0.0, 1.0), nfft=2)
+                self.assertEqual(result.bin_indices, bins)
+                self.assertEqual((result.reference_power, result.decoded_power), (expected, expected))
+                self.assertEqual(result.change_db, 0.0)
+
+    def test_reciprocal_window_weights_keep_weighted_signal_and_exact_energy(self):
+        signal = (2.0**600, 1.0)
+        pair = paired(signal, signal)
+        weights = (2.0**-600, 1.0)
+        expected = 2 / (1 + F(1, 2**1200))
+        for band, power in (((0, 24000), expected), ((0, 12000), expected), ((12000, 24000), F(0))):
+            with self.subTest(band=band):
+                result = measure_band_power(pair, band_hz=band, window=weights, nfft=2)
+                self.assertEqual((result.reference_power, result.decoded_power), (power, power))
+                self.assertEqual(result.change_db, 0.0 if power else None)
+
+    def test_window_products_can_exceed_the_binary64_exponent_range(self):
+        for amplitude in (2.0**800, 2.0**-800):
+            with self.subTest(amplitude=amplitude):
+                signal = (amplitude,) * 2
+                result = measure_band_power(paired(signal, signal), band_hz=(0, 12000), window=signal)
+                expected = F(amplitude)**2
+                self.assertEqual((result.reference_power, result.decoded_power), (expected, expected))
+                self.assertEqual(result.change_db, 0.0)
+
+    def test_narrow_band_preserves_power_after_large_terms_cancel(self):
+        large = 2.0**600
+        pair = paired((large, 1.0, -large, 0.0), (0.0, 1.0, 0.0, 0.0))
+        result = measure_band_power(pair, band_hz=(0, 12000), window=(1.0,) * 4)
+        self.assertEqual(result.bin_indices, (0,))
+        self.assertEqual((result.reference_power, result.decoded_power), (F(1, 16), F(1, 16)))
+        self.assertEqual(result.change_db, 0.0)
 
     def test_invalid_band_window_and_fft_reject(self):
         pair = paired((.5,) * 4, (.5,) * 4)
