@@ -61,6 +61,7 @@ are not standalone installed host plugins.
 | [audio-impulse-response](audio-impulse-response/SKILL.md) | Measure a clocked impulse response. Check capture support, excitation nulls, and first and strongest arrivals. |
 | [audio-room-acoustics](audio-room-acoustics/SKILL.md) | Estimate room decay and early energy from a band-filtered impulse response. Check position, tail, noise, and cutoff timing. |
 | [audio-speaker-alignment](audio-speaker-alignment/SKILL.md) | Compare two measured crossover paths on shared timing and support. Check delay, gain, polarity, and the measured combined response. |
+| [audio-spatial-localization](audio-spatial-localization/SKILL.md) | Fit acoustic source locations or directions to synchronized microphone pair delays. Check bounds, support, and ambiguity. |
 | [audio-loudness-range](audio-loudness-range/SKILL.md) | EBU Tech 3342 programme LRA, gated short-term distributions, percentiles, timing and fixture verification |
 | [audio-envelope-dynamics](audio-envelope-dynamics/SKILL.md) | Select and verify attack/release amplitude and RMS envelopes, explicit time constants, per-channel linking, and compressor/expander gain-reduction control |
 | [audio-fractional-octave-rta](audio-fractional-octave-rta/SKILL.md) | Measure octave and fractional-octave band power with IEC base-10 geometry, Welch integration, per-channel levels, and explicit frequency coverage |
