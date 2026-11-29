@@ -13,6 +13,7 @@
 | [SPL metering skill #52 research](handoffs/2026-11-26-audio-spl-metering-research-r01.md) | Active | Calibrated pressure, Leq energy aggregation, and Fast/Slow time weighting |
 | [SPL metering skill #52 implementation and review](handoffs/2026-11-28-audio-spl-metering-implementation-r01.md) | Active | Calibrated exposure, measurement coverage, detector ready times, and checked A/C response |
 | [Microphone calibration skill #53 research](handoffs/2026-11-26-audio-microphone-calibration-research-r01.md) | Active | Reference level, chain gain, field response and uncertainty |
+| [Microphone calibration skill #53 implementation and review](handoffs/2026-11-28-audio-microphone-calibration-implementation-r01.md) | Active | Qualified tap calibration, pressure handoff, drift, field response, and signed uncertainty |
 | [Impulse response skill #54 research](handoffs/2026-11-26-audio-impulse-response-research-r01.md) | Active | Linear support, deconvolution, spectral nulls and wrapped echoes |
 | [Room acoustics skill #55 research](handoffs/2026-11-26-audio-room-acoustics-research-r01.md) | Active | Decay fit ranges, usable tail, noise-floor bias and clarity |
 | [Speaker alignment skill #56 research](handoffs/2026-11-26-audio-speaker-alignment-research-r01.md) | Active | Coherent crossover sums, arrival timing, delay and polarity |
