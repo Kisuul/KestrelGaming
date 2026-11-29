@@ -59,6 +59,7 @@ are not standalone installed host plugins.
 | [audio-spl-metering](audio-spl-metering/SKILL.md) | Calibrated airborne pressure, A/C/Z weighting, Leq with interval coverage, Fast/Slow maxima, and sample peaks |
 | [audio-microphone-calibration](audio-microphone-calibration/SKILL.md) | Qualify a microphone and tap for pressure conversion. Check gain drift, field response, and uncertainty. |
 | [audio-impulse-response](audio-impulse-response/SKILL.md) | Measure a clocked impulse response. Check capture support, excitation nulls, and first and strongest arrivals. |
+| [audio-room-acoustics](audio-room-acoustics/SKILL.md) | Estimate room decay and early energy from a band-filtered impulse response. Check position, tail, noise, and cutoff timing. |
 | [audio-loudness-range](audio-loudness-range/SKILL.md) | EBU Tech 3342 programme LRA, gated short-term distributions, percentiles, timing and fixture verification |
 | [audio-envelope-dynamics](audio-envelope-dynamics/SKILL.md) | Select and verify attack/release amplitude and RMS envelopes, explicit time constants, per-channel linking, and compressor/expander gain-reduction control |
 | [audio-fractional-octave-rta](audio-fractional-octave-rta/SKILL.md) | Measure octave and fractional-octave band power with IEC base-10 geometry, Welch integration, per-channel levels, and explicit frequency coverage |
