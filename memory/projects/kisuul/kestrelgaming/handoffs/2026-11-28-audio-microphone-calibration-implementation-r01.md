@@ -8,7 +8,7 @@ evidence: observed
 author: Kestrel
 created: 2026-11-28
 updated: 2026-11-28
-sources: "Audio base at b6f44668a122daa267e2153b320567f9a8e10372, Skill 53 research in merged PR #56, and executed scale, response, drift, and uncertainty checks."
+sources: "Audio base at b6f44668a122daa267e2153b320567f9a8e10372, Skill 53 research in merged PR #56, executed checks, and Gauge finding G53-F01 on PR #77."
 ---
 
 # Microphone calibration skill #53 implementation and review
@@ -29,7 +29,7 @@ applied stimulus and report both observation intervals.
 
 ## Evidence
 
-- The 29 focused tests cover acquisition qualification,
+- The original 29 focused tests cover acquisition qualification,
   gain reuse, channel selection, gaps, drift, response
   correction, and shared uncertainty. They caught all
   11 deliberately introduced faults.
@@ -49,12 +49,28 @@ applied stimulus and report both observation intervals.
   Using that bin for calibration raises the resulting scale
   by 3.09385429819 dB.
 
+## Response interpolation correction
+
+Gauge found that separate binary64 conversions of tiny
+logarithmic distances can erase their ratio. An arithmetic
+replay at a relative gap of $2^{-1073}$ reproduced 0 dB
+at the midpoint of the forward 0 to 6 dB curve. The
+corrected blend retains the exact relative spacing for
+tiny gaps and returns −3 dB at that midpoint.
+[Finding G53-F01](https://github.com/Kisuul/KestrelGaming/pull/77#pullrequestreview-6100950248)
+
+The two added tests cover the quarter points for both
+sign conventions and a very small distance to either
+knot of a wider interval.
+[Field response fixtures](../../../../../tests/fixtures/AUDIO_MICROPHONE_CALIBRATION_GOLDENS.md#field-response)
+
 ## Next action
 
 Check that the 94.100 dB fixture uses the effective level.
 Apply the old scale after a gain change and verify the path
 rejects it. Compare the forward and inverse field curves
-at their endpoints and log-frequency midpoint. Check the
+at their endpoints and log-frequency midpoint. Replay the
+tiny-spacing fixtures and check both correction signs. Check the
 nonzero field offset at the anchor and the repeated
 correction ID. Review the drift and shared-source budgets
 with both coefficient signs.

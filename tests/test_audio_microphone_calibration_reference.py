@@ -351,6 +351,30 @@ class ResponseTests(unittest.TestCase):
         self.assertEqual(response.correction_db(upper), -6.)
 
 
+    def test_subnormal_log_spans_preserve_interior_corrections(self):
+        lower = F(1000)
+        for exponent in range(1070, 1075):
+            gap = lower / 2**exponent
+            points = ((lower, 0), (lower + gap, 6))
+            for convention, sign in (("forward_db", -1), ("inverse_db", 1)):
+                response = curve(points=points, convention=convention)
+                for part in (F(1, 4), F(1, 2), F(3, 4)):
+                    with self.subTest(exponent=exponent, convention=convention, part=part):
+                        expected = sign * float(6 * part)
+                        self.assertEqual(response.correction_db(lower + gap * part), expected)
+
+    def test_small_distance_to_either_knot_survives_the_gain_blend(self):
+        lower, upper = F(1000), F(2000)
+        tiny_gap = F(1, 2**1080)
+        large_gain = 2.0**1000
+        expected = -2.0**-80 / math.log(2)
+        for query, gains in ((lower * (1 + tiny_gap), (0, large_gain)),
+                             (upper / (1 + tiny_gap), (large_gain, 0))):
+            with self.subTest(gains=gains):
+                response = curve(points=((lower, gains[0]), (upper, gains[1])))
+                self.assertTrue(math.isclose(response.correction_db(query), expected, rel_tol=4e-15))
+
+
 class UncertaintyTests(unittest.TestCase):
     def test_independent_and_expanded_budget(self):
         terms = (UncertaintyTerm("certificate", .20), UncertaintyTerm("repeat", .10), UncertaintyTerm("gain", .15))

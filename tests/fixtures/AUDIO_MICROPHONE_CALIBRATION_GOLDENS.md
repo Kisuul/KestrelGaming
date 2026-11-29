@@ -31,6 +31,7 @@ times its listed RMS. Use phase in radians and start at sample zero.
 | In the B&K 4231 half-inch example, use 94.00 dB pressure and 93.85 dB for the assigned free-field reference. | The transfer ratio is 0.98287887300. Applying the same transfer twice incurs a further −0.15 dB error. The correction keeps one ID across its stage and revision records. |
 | Measure 20 mV RMS at a point with sensitivity 0.100 V/Pa. Try 0.050 V/Pa as the scalar at that point. | The point value is 0.200 Pa RMS. The stale scalar gives 0.400 Pa RMS. In a separate chain with $S=0.050$ V/Pa and $G=2$ tap units/V, $K=10$ Pa/tap unit. |
 | Use 0 dB and $20\log_{10}2$ as forward response points at 1 and 4 kHz. | Correction factors at 1, 2 and 4 kHz are 1, $1/\sqrt{2}$, and $1/2$. Use the same factors with opposite dB signs under the inverse convention. Preserve an explicit anchor offset. |
+| Use 0 and 6 dB at $f_0=1000$ Hz and $f_1=f_0(1+2^{-k})$ for $k=1070$ through 1074. Query one-quarter, one-half, and three-quarters of the exact interval. | Forward corrections are −1.5, −3, and −4.5 dB. The same values entered as inverse dB give +1.5, +3, and +4.5 dB. These synthetic gaps check interpolation arithmetic. |
 
 ## Uncertainty
 

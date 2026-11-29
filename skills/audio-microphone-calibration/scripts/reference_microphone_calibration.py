@@ -18,6 +18,7 @@ Number = Union[int, float, Fraction]
 FrequencyBand = tuple[Fraction, Fraction]
 _LN_10 = log(10)
 _LOG10_2 = log10(2)
+_LOG1P_LINEAR_LIMIT = Fraction(1, 2**53)
 
 
 def _finite(value: Number, name: str) -> float:
@@ -262,6 +263,14 @@ def compare_checks(before: ToneObservation, after: ToneObservation, *, limit_db:
     return DriftReport(before.interval, after.interval, _finite(raw_change - reference_change, "drift"), limit)
 
 
+def _log_spacing(lower: Fraction, upper: Fraction) -> Fraction:
+    relative_gap = (upper - lower) / lower
+    if relative_gap <= _LOG1P_LINEAR_LIMIT:
+        # The error of log1p(x) approximated by x is at most x**2 / 2.
+        return relative_gap
+    return Fraction(_LN_10 * _log_ratio(upper / lower))
+
+
 @dataclass(frozen=True)
 class ResponseCurve:
     correction_id: str
@@ -300,13 +309,11 @@ class ResponseCurve:
             gain_db = float(high_db)
         else:
             low, low_db = self.points[index - 1]
-            span = _log_ratio(high / low)
-            if span:
-                proportion = min(1.0, _log_ratio(frequency_hz / low) / span)
-            else:
-                # For subnormal relative spacing, log(1+x) and x have the same working precision.
-                proportion = float((frequency_hz - low) / (high - low))
-            gain_db = (1 - proportion) * float(low_db) + proportion * float(high_db)
+            from_lower = _log_spacing(low, frequency_hz)
+            to_upper = _log_spacing(frequency_hz, high)
+            # Keep both weights through the dB blend, including at the ends of the span.
+            weighted_gain = to_upper * Fraction(low_db) + from_lower * Fraction(high_db)
+            gain_db = float(weighted_gain / (from_lower + to_upper))
         return -gain_db if self.convention == "forward_db" else gain_db
 
 

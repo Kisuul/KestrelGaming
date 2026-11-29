@@ -105,9 +105,17 @@ response in dB. Keep any field offset at the anchor.
 
 Query only the overlap of the measured band and curve
 support. The reference interpolates dB on log frequency
-between exact frequency knots. Use a stable correction ID
-across revisions of the same correction. Reject an ID that
-is already in the tap or reference correction record.
+between exact frequency knots. For a relative spacing
+$x \le 2^{-53}$, it uses the exact $x$ for $\ln(1+x)$.
+The error is at most $x^2/2$. It retains the spacing
+through the weighted dB calculation before rounding the
+result. These bounds concern arithmetic on the declared
+knots. Physical frequency resolution comes from the
+measurement and calibration data.
+
+Use a stable correction ID across revisions of the same
+correction. Reject an ID that is already in the tap or
+reference correction record.
 Magnitude data support point corrections. Waveform
 equalization needs independent complex response data and
 a verified filter with known delay and support.
