@@ -25,6 +25,7 @@
 | [Surround analysis skill #58 research](handoffs/2026-11-26-audio-surround-analysis-research-r01.md) | Active | Channel identity, labeled routing probes, headroom and LFE paths |
 | [Surround analysis skill #58 implementation and review](handoffs/2026-11-28-audio-surround-analysis-implementation-r01.md) | Active | Labeled matrix checks, peak bounds, joint power, and signed output residuals |
 | [Loopback latency skill #59 research](handoffs/2026-11-26-audio-loopback-latency-research-r01.md) | Active | Path timing, first and strongest arrivals, exact clocks and drift |
+| [Loopback latency skill #59 implementation and review](handoffs/2026-11-29-audio-loopback-latency-implementation-r01.md) | Active | Qualified probe peaks, paired support, and exact counter diagnostics |
 | [Voice activity skill #60 research](handoffs/2026-11-26-audio-voice-activity-research-r01.md) | Active | Decision support, speech boundaries, hysteresis and readiness |
 | [Formant analysis skill #61 research](handoffs/2026-11-26-audio-formant-analysis-research-r01.md) | Active | Pole conversion, LPC model support and sparse harmonics |
 | [Speech intelligibility skill #62 research](handoffs/2026-11-26-audio-speech-intelligibility-research-r01.md) | Active | Listening and recognizer scores, modulation transfer and matched references |
