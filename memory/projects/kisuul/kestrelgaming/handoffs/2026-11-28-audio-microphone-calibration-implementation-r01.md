@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-28-audio-microphone-calibration-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-28
 updated: 2026-11-28
-sources: "Audio base at b6f44668a122daa267e2153b320567f9a8e10372, Skill 53 research in merged PR #56, executed checks, and Gauge finding G53-F01 on PR #77."
+sources: "Audio base at b6f44668a122daa267e2153b320567f9a8e10372, Skill 53 research in merged PR #56, executed checks, and Gauge finding G53-F01 on PR #77. Gauge reviewed 95451cf55ac794a927da471441b47f3036ad55ec. PR #77 merged at ba5f1d784edfc8203322c0625cdbff2aa8a80744."
 ---
 
 # Microphone calibration skill #53 implementation and review
@@ -16,6 +16,10 @@ sources: "Audio base at b6f44668a122daa267e2153b320567f9a8e10372, Skill 53 resea
 ## Summary
 
 **Task outcome:** COMPLETE
+
+Skill #53 merged in [PR #77](https://github.com/Kisuul/KestrelGaming/pull/77) at `ba5f1d7`.
+Gauge gave technical GO at `95451cf`.
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/77#pullrequestreview-6100983758)
 
 The reference binds a qualified calibrator reading to one
 microphone channel, input path, gain, and capture epoch.
@@ -65,6 +69,10 @@ knot of a wider interval.
 [Field response fixtures](../../../../../tests/fixtures/AUDIO_MICROPHONE_CALIBRATION_GOLDENS.md#field-response)
 
 ## Next action
+
+Use the [current curriculum ledger](2026-11-17-audio-curriculum-status-r01.md) for the next module.
+
+### Review plan at submission
 
 Check that the 94.100 dB fixture uses the effective level.
 Apply the old scale after a gain change and verify the path

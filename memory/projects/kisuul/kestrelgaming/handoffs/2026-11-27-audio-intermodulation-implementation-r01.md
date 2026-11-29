@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-27-audio-intermodulation-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-27
-updated: 2026-11-27
-sources: "Audio branch at db83e5180e67ec31487226c60648671a237287e1, Skill 46 research from merged PR #55, and executed waveform and geometry checks."
+updated: 2026-11-28
+sources: "Audio branch at db83e5180e67ec31487226c60648671a237287e1, Skill 46 research from merged PR #55, and executed waveform and geometry checks. Gauge reviewed d81b24f765ac2dfb6c8e346b2f5382c17d8f2e5f. PR #70 merged at d5dcd2728274f1adf74cdaa27b01a93335a6cd03."
 ---
 
 # Intermodulation skill #46 implementation and review
@@ -16,6 +16,10 @@ sources: "Audio branch at db83e5180e67ec31487226c60648671a237287e1, Skill 46 res
 ## Summary
 
 **Task outcome:** COMPLETE
+
+Skill #46 merged in [PR #70](https://github.com/Kisuul/KestrelGaming/pull/70) at `d5dcd27`.
+Gauge gave technical GO at `d81b24f`.
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/70#pullrequestreview-6094177659)
 
 The skill measures known two-tone products on a
 rectangular coherent capture. The report keeps signed
@@ -55,6 +59,10 @@ and the quadratic or cubic family for collision checks.
   the low and high output carriers, respectively.
 
 ## Next action
+
+Use the [current curriculum ledger](2026-11-17-audio-curriculum-status-r01.md) for the next module.
+
+### Review plan at submission
 
 Give Gauge the two-rate fold with both candidate families,
 the 21 kHz shared-bin phases, the paired and unpaired

@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-28-audio-codec-artifacts-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-28
 updated: 2026-11-28
-sources: "Audio branch at 17291cb1f586b8a92cbc88640e2a2e6bf1c8bde3, Skill 51 research from merged PR #55, executed codec fixtures, and Gauge finding G51-F01 on PR #75."
+sources: "Audio branch at 17291cb1f586b8a92cbc88640e2a2e6bf1c8bde3, Skill 51 research from merged PR #55, executed codec fixtures, and Gauge finding G51-F01 on PR #75. Gauge reviewed e92c95b7a0188ccd3a0185fb12bfb2e7d52ecf2a. PR #75 merged at b6b06df163957f2fb11aa0d58b9b878ab01b6e10."
 ---
 
 # Codec artifacts skill #51 implementation and review
@@ -16,6 +16,10 @@ sources: "Audio branch at 17291cb1f586b8a92cbc88640e2a2e6bf1c8bde3, Skill 51 res
 ## Summary
 
 **Task outcome:** COMPLETE
+
+Skill #51 merged in [PR #75](https://github.com/Kisuul/KestrelGaming/pull/75) at `b6b06df`.
+Gauge gave technical GO at `e92c95b`.
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/75#pullrequestreview-6100481419)
 
 The reference maps returned decoded windows through
 the declared presentation interval. It records excluded
@@ -72,6 +76,10 @@ full-band power. A NumPy cross-check also matched a
 [Window scaling fixtures](../../../../../tests/fixtures/AUDIO_CODEC_ARTIFACTS_GOLDENS.md#window-scaling-fixtures)
 
 ## Next action
+
+Use the [current curriculum ledger](2026-11-17-audio-curriculum-status-r01.md) for the next module.
+
+### Review plan at submission
 
 Check both sides of the window scaling fixtures on the
 updated review head. Confirm the power in DC and Nyquist

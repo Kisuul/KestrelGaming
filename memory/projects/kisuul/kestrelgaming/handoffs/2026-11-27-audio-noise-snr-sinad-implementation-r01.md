@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-27-audio-noise-snr-sinad-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-27
-updated: 2026-11-27
-sources: "Audio branch at d5dcd2728274f1adf74cdaa27b01a93335a6cd03, Skill 47 research from merged PR #55, and executed coherent and quiet-input checks."
+updated: 2026-11-28
+sources: "Audio branch at d5dcd2728274f1adf74cdaa27b01a93335a6cd03, Skill 47 research from merged PR #55, and executed coherent and quiet-input checks. Gauge reviewed 2e2023bbb2b62b0aa38a0a04b07d31d730b47cee. PR #71 merged at 52cb9fac1dd5d19ee61626adffd6286ba73742b4."
 ---
 
 # Noise, SNR, and SINAD skill #47 implementation and review
@@ -16,6 +16,10 @@ sources: "Audio branch at d5dcd2728274f1adf74cdaa27b01a93335a6cd03, Skill 47 res
 ## Summary
 
 **Task outcome:** COMPLETE
+
+Skill #47 merged in [PR #71](https://github.com/Kisuul/KestrelGaming/pull/71) at `52cb9fa`.
+Gauge gave technical GO at `2e2023b`.
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/71#pullrequestreview-6094725933)
 
 The reference reports in-band quiet-input noise and
 driven SNR and SINAD on complete rectangular records.
@@ -55,6 +59,10 @@ admitted residual.
   error power 0.02 steps squared.
 
 ## Next action
+
+Use the [current curriculum ledger](2026-11-17-audio-curriculum-status-r01.md) for the next module.
+
+### Review plan at submission
 
 Give Gauge the SNR-only mask, the two Welch grids,
 the zero-noise case with a nonzero harmonic, and the

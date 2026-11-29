@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-27-audio-thd-thdn-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-27
-updated: 2026-11-27
-sources: "Audio branch at 911038359fb5a6d7159f141502fe00454450505e, merged research PR #55, analytic fixtures, and an independent NumPy FFT comparison."
+updated: 2026-11-28
+sources: "Audio branch at 911038359fb5a6d7159f141502fe00454450505e, merged research PR #55, analytic fixtures, and an independent NumPy FFT comparison. Gauge reviewed c2fb212650148133e5e6af43958b40d4b8faddca. PR #69 merged at db83e5180e67ec31487226c60648671a237287e1."
 ---
 
 # THD and THD+N skill #45 implementation and review
@@ -16,6 +16,10 @@ sources: "Audio branch at 911038359fb5a6d7159f141502fe00454450505e, merged resea
 ## Summary
 
 **Task outcome:** COMPLETE
+
+Skill #45 merged in [PR #69](https://github.com/Kisuul/KestrelGaming/pull/69) at `db83e51`.
+Gauge gave technical GO at `c2fb212`.
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/69#pullrequestreview-6093547198)
 
 The skill keeps four powers with three named ratios. The
 reference measures a rectangular, unpadded coherent
@@ -50,6 +54,10 @@ closure.
   when removing the fundamental component.
 
 ## Next action
+
+Use the [current curriculum ledger](2026-11-17-audio-curriculum-status-r01.md) for the next module.
+
+### Review plan at submission
 
 Give Gauge the equal-power denominator counterexample,
 the weak residual with equal rounded totals, and the

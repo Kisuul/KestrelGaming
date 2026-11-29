@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-27-audio-dropout-detection-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-27
-updated: 2026-11-27
-sources: "Audio branch at 52cb9fac1dd5d19ee61626adffd6286ba73742b4, Skill 50 research from merged PR #55, and executed coverage, playout, partition, and quiet-window checks."
+updated: 2026-11-28
+sources: "Audio branch at 52cb9fac1dd5d19ee61626adffd6286ba73742b4, Skill 50 research from merged PR #55, and executed coverage, playout, partition, and quiet-window checks. Gauge reviewed ef5c76f5de5d2333dd8a4fc3ead5644eefd79285. PR #74 merged at ff45cfd421c5054241e77b7db58e09819e18851d."
 ---
 
 # Dropout detection skill #50 implementation and review
@@ -16,6 +16,10 @@ sources: "Audio branch at 52cb9fac1dd5d19ee61626adffd6286ba73742b4, Skill 50 res
 ## Summary
 
 **Task outcome:** COMPLETE
+
+Skill #50 merged in [PR #74](https://github.com/Kisuul/KestrelGaming/pull/74) at `ff45cfd`.
+Gauge gave technical GO at `ef5c76f`. The integration review covered base `52cb9fa`.
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/74#pullrequestreview-6099391601)
 
 The reference audits source coordinates, explicit playout
 provenance, and channel-specific quiet intervals. An early
@@ -48,6 +52,10 @@ with complete adjacent active context.
   exclusive frontier is 1012.
 
 ## Next action
+
+Use the [current curriculum ledger](2026-11-17-audio-curriculum-status-r01.md) for the next module.
+
+### Review plan at submission
 
 Check the three-frame early offset with one frame of overlap.
 Compare a provisional hole recovered in source order with a

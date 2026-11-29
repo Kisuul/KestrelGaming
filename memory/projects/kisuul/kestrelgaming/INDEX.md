@@ -1,6 +1,6 @@
 # Kisuul/KestrelGaming
 
-**30 of 73 audio skills accepted as of 2026-11-20.** 43 modules remain. Next is Skill #31, `audio-stereo-correlation`. [Current curriculum ledger](handoffs/2026-11-17-audio-curriculum-status-r01.md)
+**53 of 73 audio skills accepted as of 2026-11-28.** 20 modules remain. Next is Skill #54, `audio-impulse-response`. [Current curriculum ledger](handoffs/2026-11-17-audio-curriculum-status-r01.md)
 
 | Record | Status | Use |
 | --- | --- | --- |
@@ -11,9 +11,9 @@
 | [Mathematics package completion](handoffs/2026-11-03-math-package-completion-r02.md) | Active | Six completed procedures, fixture repairs, evaluation protocol, exact local evidence and remaining limits |
 | [Audio curriculum status](handoffs/2026-11-17-audio-curriculum-status-r01.md) | Active | Accepted inventory, pending modules, next skill, and the owner merge gate |
 | [SPL metering skill #52 research](handoffs/2026-11-26-audio-spl-metering-research-r01.md) | Active | Calibrated pressure, Leq energy aggregation, and Fast/Slow time weighting |
-| [SPL metering skill #52 implementation and review](handoffs/2026-11-28-audio-spl-metering-implementation-r01.md) | Active | Calibrated exposure, measurement coverage, detector ready times, and checked A/C response |
+| [SPL metering skill #52 implementation and review](handoffs/2026-11-28-audio-spl-metering-implementation-r01.md) | Archived | Accepted in PR #76. Calibrated exposure, measurement coverage, detector ready times, and checked A/C response |
 | [Microphone calibration skill #53 research](handoffs/2026-11-26-audio-microphone-calibration-research-r01.md) | Active | Reference level, chain gain, field response and uncertainty |
-| [Microphone calibration skill #53 implementation and review](handoffs/2026-11-28-audio-microphone-calibration-implementation-r01.md) | Active | Qualified tap calibration, pressure handoff, drift, field response, and signed uncertainty |
+| [Microphone calibration skill #53 implementation and review](handoffs/2026-11-28-audio-microphone-calibration-implementation-r01.md) | Archived | Accepted in PR #77. Qualified tap calibration, pressure handoff, drift, field response, and signed uncertainty |
 | [Impulse response skill #54 research](handoffs/2026-11-26-audio-impulse-response-research-r01.md) | Active | Linear support, deconvolution, spectral nulls and wrapped echoes |
 | [Room acoustics skill #55 research](handoffs/2026-11-26-audio-room-acoustics-research-r01.md) | Active | Decay fit ranges, usable tail, noise-floor bias and clarity |
 | [Speaker alignment skill #56 research](handoffs/2026-11-26-audio-speaker-alignment-research-r01.md) | Active | Coherent crossover sums, arrival timing, delay and polarity |
@@ -29,12 +29,12 @@
 | [Source separation skill #66 research](handoffs/2026-11-26-audio-source-separation-research-r01.md) | Active | Stem assignment, gain, reconstruction and SI-SDR |
 | [Denoising evaluation skill #67 research](handoffs/2026-11-26-audio-denoising-evaluation-research-r01.md) | Active | Target preservation, noise reduction, listening and scorer evidence |
 | [Onset detection skill #36 research](handoffs/2026-11-21-audio-onset-detection-research-r01.md) | Active | Positive flux, attack timing, spectral motion, peak readiness, and scoring fixtures |
-| [Onset detection skill #36 implementation](handoffs/2026-11-26-audio-onset-detection-implementation-r01.md) | Active | Positive novelty, exact peak readiness, callback replay, and event matching |
-| [Stereo correlation skill #31 implementation and review](handoffs/2026-11-21-audio-stereo-correlation-implementation-r01.md) | Active | Exact window moments, binary64 rounding, and measured mono retention |
+| [Onset detection skill #36 implementation](handoffs/2026-11-26-audio-onset-detection-implementation-r01.md) | Archived | Accepted in PR #59. Positive novelty, exact peak readiness, callback replay, and event matching |
+| [Stereo correlation skill #31 implementation and review](handoffs/2026-11-21-audio-stereo-correlation-implementation-r01.md) | Archived | Accepted in PR #41. Exact window moments, binary64 rounding, and measured mono retention |
 | [Multiresolution spectrum skill #24 review handoff](handoffs/2026-11-17-audio-multiresolution-spectrum-implementation-r01.md) | Archived | Accepted in PR #25. Implementation evidence includes 35 focused tests, 627 repository tests, and numerical comparisons. |
 | [Audio skill library implementation and backlog — 19/73 checkpoint](handoffs/2026-11-03-audio-skills-roadmap.md) | Superseded | Historical milestone, prior numerical evidence and past assignments; follow the current status above |
 | [Beat tracking skill #37 research](handoffs/2026-11-21-audio-beat-tracking-research-r01.md) | Active | Tempo and phase hypotheses, weak-evidence paths, timing, and beat-scoring fixtures |
-| [Beat tracking skill #37 implementation](handoffs/2026-11-26-audio-beat-tracking-implementation-r01.md) | Active | Period evidence, phase paths, elapsed support, and merged onset replay |
+| [Beat tracking skill #37 implementation](handoffs/2026-11-26-audio-beat-tracking-implementation-r01.md) | Archived | Accepted in PR #60. Period evidence, phase paths, elapsed support, and merged onset replay |
 | [Spectral descriptors research](handoffs/2026-11-20-audio-spectral-descriptors-research-r01.md) | Active | Discrete PSD weighting, endpoint mass, gain invariance and flux checks |
 | [Harmonic analysis research](handoffs/2026-11-20-audio-harmonic-analysis-research-r01.md) | Active | Peak interpolation, harmonic assignment, resolution and ambiguous fundamentals |
 | [Cepstral analysis research](handoffs/2026-11-20-audio-cepstral-analysis-research-r01.md) | Active | Real cepstrum, parity, spectral nulls, echo coefficients and liftering |
@@ -60,12 +60,12 @@
 | [Audio provenance reviewed integration — skill #16](handoffs/2026-11-04-audio-provenance-integration-r01.md) | Active | PR #11 accepted into audio branch; 3 defects fixed, 337 passing tests, 16/73 milestone |
 | [Audio stream-buffering skill #15 completion](handoffs/2026-11-04-audio-stream-buffering-completion-r01.md) | Active | Verified FIFO/xrun module with 36 tests, CI evidence, 15/73 milestone and next numerical-stability assignment |
 | [Audio filter-design skill #14 completion](handoffs/2026-11-04-audio-filter-design-completion-r01.md) | Active | Verified FIR/IIR module and SciPy evidence; 14/73, 59 pending; next audio-buffering assignment |
-| [Group delay skill #35 implementation and review](handoffs/2026-11-21-audio-group-delay-implementation-r01.md) | Active | Filter derivatives, qualified aperture slopes, timing offsets, and spectral support |
+| [Group delay skill #35 implementation and review](handoffs/2026-11-21-audio-group-delay-implementation-r01.md) | Archived | Accepted in PR #48. Filter derivatives, qualified aperture slopes, timing offsets, and spectral support |
 | [Audio curriculum checkpoint — 13/73](handoffs/2026-11-04-audio-curriculum-checkpoint-13-of-73-r01.md) | Active | Verified 2026-11-04 branch snapshot, 60 pending modules, owner merge gate and safe next-agent pickup |
 | [Audio owner full-completion merge gate](2026-11-04-audio-curriculum-full-completion-gate-r01.md) | Active | Owner decision: no merge of PR #2 until all 73 audio modules are completed |
-| [Cross-correlation skill #34 implementation and review](handoffs/2026-11-21-audio-cross-correlation-implementation-r01.md) | Active | Clock-referenced delay, paired lag support, exact score ranking, and peak ambiguity |
-| [Mid/Side analysis skill #32 implementation and review](handoffs/2026-11-21-audio-mid-side-analysis-implementation-r01.md) | Active | Exact component power, RMS rounding, gain and mono delivery, and band cancellation |
-| [Phase and coherence skill #33 implementation and review](handoffs/2026-11-21-audio-phase-coherence-implementation-r01.md) | Active | Paired Welch support, signed cross phase, exact pooled powers, and diagnostic fixtures |
+| [Cross-correlation skill #34 implementation and review](handoffs/2026-11-21-audio-cross-correlation-implementation-r01.md) | Archived | Accepted in PR #47. Clock-referenced delay, paired lag support, exact score ranking, and peak ambiguity |
+| [Mid/Side analysis skill #32 implementation and review](handoffs/2026-11-21-audio-mid-side-analysis-implementation-r01.md) | Archived | Accepted in PR #42. Exact component power, RMS rounding, gain and mono delivery, and band cancellation |
+| [Phase and coherence skill #33 implementation and review](handoffs/2026-11-21-audio-phase-coherence-implementation-r01.md) | Archived | Accepted in PR #44. Paired Welch support, signed cross phase, exact pooled powers, and diagnostic fixtures |
 | [Cross-correlation skill #34 research](handoffs/2026-11-21-audio-cross-correlation-research-r01.md) | Active | Signed lag and sample support, linear FFT checks, peak ambiguity, and PHAT limits |
 | [Harmonic analysis skill #26 implementation and review](handoffs/2026-11-20-audio-harmonic-analysis-implementation-r01.md) | Archived | Accepted in PR #32. Peak refinement, controlled resolution fixtures, exact harmonic gates, and review evidence |
 | [Audio parallel-agent onboarding](handoffs/2026-11-04-audio-parallel-work-onboarding-r01.md) | Active | Proposed unclaimed work lanes, safe branches, agent handoffs and coordinator checks |
@@ -80,33 +80,33 @@
 | [Mid/Side analysis skill #32 research](handoffs/2026-11-21-audio-mid-side-analysis-research-r01.md) | Active | Matrix conventions, band power, Side gain, headroom and mono fold-down fixtures |
 | [Phase and coherence skill #33 research](handoffs/2026-11-21-audio-phase-coherence-research-r01.md) | Active | Welch averaging, signed cross phase, segment alignment and uncertainty fixtures |
 | [Rhythm analysis skill #38 research](handoffs/2026-11-26-audio-rhythm-analysis-research-r01.md) | Active | Beat-relative positions, subdivision ties, swing and tempo harmonics |
-| [Rhythm analysis skill #38 implementation](handoffs/2026-11-26-audio-rhythm-analysis-implementation-r01.md) | Active | Exact rhythm measurements, signed grid fits, voice continuity, and timing replay |
+| [Rhythm analysis skill #38 implementation](handoffs/2026-11-26-audio-rhythm-analysis-implementation-r01.md) | Archived | Accepted in PR #61. Exact rhythm measurements, signed grid fits, voice continuity, and timing replay |
 | [Pitch tracking skill #39 research](handoffs/2026-11-26-audio-pitch-tracking-research-r01.md) | Active | Lag-difference candidates, voicing, missing fundamental and interpolation fixtures |
-| [Pitch tracking skill #39 implementation and review](handoffs/2026-11-26-audio-pitch-tracking-implementation-r01.md) | Active | Fixed lag support, range-edge fits, voicing, sample clock, and review evidence |
+| [Pitch tracking skill #39 implementation and review](handoffs/2026-11-26-audio-pitch-tracking-implementation-r01.md) | Archived | Accepted in PR #62. Fixed lag support, range-edge fits, voicing, sample clock, and review evidence |
 | [Tuning analysis skill #40 research](handoffs/2026-11-26-audio-tuning-analysis-research-r01.md) | Active | Circular offsets, note weighting, clock calibration and harmonic bias |
-| [Tuning analysis skill #40 implementation and review](handoffs/2026-11-26-audio-tuning-analysis-implementation-r01.md) | Active | Circular estimates, note-event weights, known-note errors, and calibrated pitch replay |
+| [Tuning analysis skill #40 implementation and review](handoffs/2026-11-26-audio-tuning-analysis-implementation-r01.md) | Archived | Accepted in PR #63. Circular estimates, note-event weights, known-note errors, and calibrated pitch replay |
 | [Chroma and harmony skill #41 research](handoffs/2026-11-26-audio-chroma-harmony-research-r01.md) | Active | Calibrated pitch-class folding, tuning, spectral support and triad ambiguity |
-| [Chroma and harmony skill #41 implementation and review](handoffs/2026-11-26-audio-chroma-harmony-implementation-r01.md) | Active | Conserved pitch-class power, anchored tuning, exact triad scores, bass and frame clock evidence |
+| [Chroma and harmony skill #41 implementation and review](handoffs/2026-11-26-audio-chroma-harmony-implementation-r01.md) | Archived | Accepted in PR #65. Conserved pitch-class power, anchored tuning, exact triad scores, bass and frame clock evidence |
 | [Event segmentation skill #42 research](handoffs/2026-11-26-audio-event-segmentation-research-r01.md) | Active | Two-sided novelty, unavailable support, boundary timing and scoring |
-| [Event segmentation skill #42 implementation and review](handoffs/2026-11-26-audio-event-segmentation-implementation-r01.md) | Active | Exact mean-change scores, gap handling, local peaks and confirmation clocks |
+| [Event segmentation skill #42 implementation and review](handoffs/2026-11-26-audio-event-segmentation-implementation-r01.md) | Archived | Accepted in PR #66. Exact mean-change scores, gap handling, local peaks and confirmation clocks |
 | [Temporal fusion skill #43 research](handoffs/2026-11-26-audio-temporal-fusion-research-r01.md) | Active | Exact clock alignment, event association, readiness, late data and shared uncertainty |
-| [Temporal fusion skill #43 implementation and review](handoffs/2026-11-26-audio-temporal-fusion-implementation-r01.md) | Active | Exact event association, coverage, frontier replay and revisions |
+| [Temporal fusion skill #43 implementation and review](handoffs/2026-11-26-audio-temporal-fusion-implementation-r01.md) | Archived | Accepted in PR #67. Exact event association, coverage, frontier replay and revisions |
 | [Audio test signals skill #44 research](handoffs/2026-11-26-audio-test-signals-research-r01.md) | Active | Exact phase, coherent tones, multitone headroom, and logarithmic sweep fixtures |
-| [Audio test signals skill #44 implementation and review](handoffs/2026-11-27-audio-test-signals-implementation-r01.md) | Active | Exact phase, block renders, multitone headroom, and sweep response tails |
+| [Audio test signals skill #44 implementation and review](handoffs/2026-11-27-audio-test-signals-implementation-r01.md) | Archived | Accepted in PR #68. Exact phase, block renders, multitone headroom, and sweep response tails |
 | [THD and THD+N skill #45 research](handoffs/2026-11-26-audio-thd-thdn-research-r01.md) | Active | Harmonic and residual powers, ratio references, and off-bin rejection |
-| [THD and THD+N skill #45 implementation and review](handoffs/2026-11-27-audio-thd-thdn-implementation-r01.md) | Active | Coherent power accounting, ratio references, and rejection fixtures |
+| [THD and THD+N skill #45 implementation and review](handoffs/2026-11-27-audio-thd-thdn-implementation-r01.md) | Archived | Accepted in PR #69. Coherent power accounting, ratio references, and rejection fixtures |
 | [Intermodulation skill #46 research](handoffs/2026-11-26-audio-intermodulation-research-r01.md) | Active | Two-tone product amplitudes, carrier references, aliasing and collisions |
-| [Intermodulation skill #46 implementation and review](handoffs/2026-11-27-audio-intermodulation-implementation-r01.md) | Active | Signed product geometry, collision groups, calibrated powers, and carrier references |
+| [Intermodulation skill #46 implementation and review](handoffs/2026-11-27-audio-intermodulation-implementation-r01.md) | Archived | Accepted in PR #70. Signed product geometry, collision groups, calibrated powers, and carrier references |
 | [Noise, SNR and SINAD skill #47 research](handoffs/2026-11-26-audio-noise-snr-sinad-research-r01.md) | Active | Band and reference definitions, PSD integration, and quantizer limits |
-| [Noise, SNR and SINAD skill #47 implementation and review](handoffs/2026-11-27-audio-noise-snr-sinad-implementation-r01.md) | Active | Quiet-input power, driven residual membership, and SNR and SINAD verification |
+| [Noise, SNR and SINAD skill #47 implementation and review](handoffs/2026-11-27-audio-noise-snr-sinad-implementation-r01.md) | Archived | Accepted in PR #71. Quiet-input power, driven residual membership, and SNR and SINAD verification |
 | [Transfer response skill #48 research](handoffs/2026-11-26-audio-transfer-response-research-r01.md) | Active | Paired response estimates, noise location, delay sign and nulls |
-| [Transfer response skill #48 implementation and review](handoffs/2026-11-27-audio-transfer-response-implementation-r01.md) | Active | Paired H1 and H2, coherence gates, exact nulls, and timing restoration |
+| [Transfer response skill #48 implementation and review](handoffs/2026-11-27-audio-transfer-response-implementation-r01.md) | Archived | Accepted in PR #72. Paired H1 and H2, coherence gates, exact nulls, and timing restoration |
 | [Clipping detection skill #49 research](handoffs/2026-11-26-audio-clipping-detection-research-r01.md) | Active | Asymmetric rails, contiguous runs, soft saturation and intersample peaks |
-| [Clipping detection skill #49 implementation and review](handoffs/2026-11-27-audio-clipping-detection-implementation-r01.md) | Active | Signed rails, float references, streaming run timing, and stage evidence |
+| [Clipping detection skill #49 implementation and review](handoffs/2026-11-27-audio-clipping-detection-implementation-r01.md) | Archived | Accepted in PR #73. Signed rails, float references, streaming run timing, and stage evidence |
 | [Dropout detection skill #50 research](handoffs/2026-11-26-audio-dropout-detection-research-r01.md) | Active | Source coverage, overlap, concealed audio and suspect quiet intervals |
-| [Dropout detection skill #50 implementation and review](handoffs/2026-11-27-audio-dropout-detection-implementation-r01.md) | Active | Exact coverage, playout replacement, and quiet-window support |
+| [Dropout detection skill #50 implementation and review](handoffs/2026-11-27-audio-dropout-detection-implementation-r01.md) | Archived | Accepted in PR #74. Exact coverage, playout replacement, and quiet-window support |
 | [Codec artifacts skill #51 research](handoffs/2026-11-26-audio-codec-artifacts-research-r01.md) | Active | Presentation alignment, codec trim, transient residuals, and controlled comparisons |
-| [Codec artifacts skill #51 implementation and review](handoffs/2026-11-28-audio-codec-artifacts-implementation-r01.md) | Active | Presentation trim, exact shifted support, transient residuals, and matched band power |
+| [Codec artifacts skill #51 implementation and review](handoffs/2026-11-28-audio-codec-artifacts-implementation-r01.md) | Archived | Accepted in PR #75. Presentation trim, exact shifted support, transient residuals, and matched band power |
 | [Reference validation skill #68 research](handoffs/2026-11-26-audio-reference-validation-research-r01.md) | Active | Independent oracles, FFT parity, tolerance, and zero padding |
 | [Measurement uncertainty skill #69 research](handoffs/2026-11-26-audio-measurement-uncertainty-research-r01.md) | Active | Budget inputs, common calibration, covariance, and expanded uncertainty |
 | [Visualization integrity skill #70 research](handoffs/2026-11-26-audio-visualization-integrity-research-r01.md) | Active | Display support, transient extrema, gaps, and density rebinning |

@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-27-audio-test-signals-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-27
-updated: 2026-11-27
-sources: "Audio branch at 911038359fb5a6d7159f141502fe00454450505e, merged research PR #55, Gauge review G44-F01, and executed phase, headroom, and FIR fixtures."
+updated: 2026-11-28
+sources: "Audio branch at 911038359fb5a6d7159f141502fe00454450505e, merged research PR #55, Gauge review G44-F01, and executed phase, headroom, and FIR fixtures. Gauge reviewed d33f4c5284d88c593b52b274b29082385cf16d3f. PR #68 merged at b3f46ed3e31a96b74e6d42b4d3982e7e49eee84f."
 ---
 
 # Audio test signals skill #44 implementation and review
@@ -16,6 +16,10 @@ sources: "Audio branch at 911038359fb5a6d7159f141502fe00454450505e, merged resea
 ## Summary
 
 **Task outcome:** COMPLETE
+
+Skill #44 merged in [PR #68](https://github.com/Kisuul/KestrelGaming/pull/68) at `b3f46ed`.
+Gauge gave technical GO at `d33f4c5`.
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/68#pullrequestreview-6093112472)
 
 The skill teaches stimulus choice, sample support,
 phase, headroom, and sweep verification. The bounded
@@ -70,6 +74,10 @@ rounds to zero. The corrected reference passed all
 1,190 local tests, including 31 focused checks.
 
 ## Next action
+
+Use the [current curriculum ledger](2026-11-17-audio-curriculum-status-r01.md) for the next module.
+
+### Review plan at submission
 
 Give Gauge both directions of the subnormal endpoint
 case and the scale and growth bounds in the contract.

@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-26-audio-temporal-fusion-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-26
-updated: 2026-11-26
-sources: "Audio branch at c37dd3423613a269619efc8369faf0978264926d, merged research PR #54, merged segmentation PR #66, and exact clock and association replay."
+updated: 2026-11-28
+sources: "Audio branch at c37dd3423613a269619efc8369faf0978264926d, merged research PR #54, merged segmentation PR #66, and exact clock and association replay. Gauge reviewed 4997d9a4ff17198c6761b4b90f77dc7aaea166e8. PR #67 merged at 911038359fb5a6d7159f141502fe00454450505e."
 ---
 
 # Temporal fusion skill #43 implementation and review
@@ -16,6 +16,10 @@ sources: "Audio branch at c37dd3423613a269619efc8369faf0978264926d, merged resea
 ## Summary
 
 **Task outcome:** COMPLETE
+
+Skill #43 merged in [PR #67](https://github.com/Kisuul/KestrelGaming/pull/67) at `9110383`.
+Gauge gave technical GO at `4997d9a`.
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/67#pullrequestreview-6085402719)
 
 The skill teaches association across explicitly mapped
 sample clocks. The reference uses a fixed inclusive
@@ -50,6 +54,10 @@ group after all declared sources clear its gate or finalize.
   [Fixture values](../../../../../tests/fixtures/AUDIO_TEMPORAL_FUSION_GOLDENS.md)
 
 ## Next action
+
+Use the [current curriculum ledger](2026-11-17-audio-curriculum-status-r01.md) for the next module.
+
+### Review plan at submission
 
 Give Gauge the fractional gate above $2^{60}$, frontier
 equality with an arriving competitor, and a revision that

@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-28-audio-spl-metering-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-28
 updated: 2026-11-28
-sources: "Skill 52 research from merged PR #56, executed pressure and weighting checks, Gauge review of PR #76, and audio base b6b06df163957f2fb11aa0d58b9b878ab01b6e10 with Skill 51 merged."
+sources: "Skill 52 research from merged PR #56, executed pressure and weighting checks, Gauge review of PR #76, and audio base b6b06df163957f2fb11aa0d58b9b878ab01b6e10 with Skill 51 merged. Gauge reviewed 8044a6e78c9befcfbe3f2938cb5110db19b0ee72. PR #76 merged at b6f44668a122daa267e2153b320567f9a8e10372."
 ---
 
 # SPL metering skill #52 implementation and review
@@ -16,6 +16,10 @@ sources: "Skill 52 research from merged PR #56, executed pressure and weighting 
 ## Summary
 
 **Task outcome:** COMPLETE
+
+Skill #52 merged in [PR #76](https://github.com/Kisuul/KestrelGaming/pull/76) at `b6f4466`.
+Gauge gave technical GO at `8044a6e`.
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/76#pullrequestreview-6100647176)
 
 The reference accepts calibrated airborne pressure in pascals.
 It applies the selected frequency weighting before it measures
@@ -51,6 +55,10 @@ and Slow maxima retain their exact sample-ready frontiers.
   [Gauge review](https://github.com/Kisuul/KestrelGaming/pull/76#pullrequestreview-6100446024)
 
 ## Next action
+
+Use the [current curriculum ledger](2026-11-17-audio-curriculum-status-r01.md) for the next module.
+
+### Review plan at submission
 
 Verify 1 Pa RMS and the 94.000 dB calibration case. Pool
 unequal-duration blocks and remove four of eight requested

@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-26-audio-event-segmentation-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-26
-updated: 2026-11-26
-sources: "Audio branch at e484bdc961913d2fab84cbd514191dd113b78319, merged research PR #54, chroma PR #65 and onset PR #59, and exact score, gap and timing checks."
+updated: 2026-11-28
+sources: "Audio branch at e484bdc961913d2fab84cbd514191dd113b78319, merged research PR #54, chroma PR #65 and onset PR #59, and exact score, gap and timing checks. Gauge reviewed 9feeb4a3d25e079e2342b6f7fbde309bdd34c44e. PR #66 merged at c37dd3423613a269619efc8369faf0978264926d."
 ---
 
 # Event segmentation skill #42 implementation and review
@@ -16,6 +16,10 @@ sources: "Audio branch at e484bdc961913d2fab84cbd514191dd113b78319, merged resea
 ## Summary
 
 **Task outcome:** COMPLETE
+
+Skill #42 merged in [PR #66](https://github.com/Kisuul/KestrelGaming/pull/66) at `c37dd34`.
+Gauge gave technical GO at `9feeb4a`.
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/66#pullrequestreview-6084337546)
 
 The [skill](../../../../../skills/audio-event-segmentation/SKILL.md)
 teaches fixed-scale change detection in sample-clocked
@@ -49,6 +53,10 @@ and reported evidence delivery.
   [Fixtures](../../../../../tests/fixtures/AUDIO_EVENT_SEGMENTATION_GOLDENS.md)
 
 ## Next action
+
+Use the [current curriculum ledger](2026-11-17-audio-curriculum-status-r01.md) for the next module.
+
+### Review plan at submission
 
 Give Gauge the missing slot and fabricated-zero comparison,
 the equal-height abrupt and gradual peaks, the wide-pulse

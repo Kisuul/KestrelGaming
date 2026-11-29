@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-26-audio-chroma-harmony-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-26
-updated: 2026-11-26
-sources: "Audio branch at 74298e8d26a74620413aafe9c4ae201f883c9740, merged research PR #54 and tuning PR #63, executed fixed-support PSD and tuning fixtures, and independent triangular and cosine references."
+updated: 2026-11-28
+sources: "Audio branch at 74298e8d26a74620413aafe9c4ae201f883c9740, merged research PR #54 and tuning PR #63, executed fixed-support PSD and tuning fixtures, and independent triangular and cosine references. Gauge reviewed 4f6da7e7c6259084c5b6fbfb4631c52f1e3c4783. PR #65 merged at e484bdc961913d2fab84cbd514191dd113b78319."
 ---
 
 # Chroma and harmony skill #41 implementation and review
@@ -16,6 +16,10 @@ sources: "Audio branch at 74298e8d26a74620413aafe9c4ae201f883c9740, merged resea
 ## Summary
 
 **Task outcome:** COMPLETE
+
+Skill #41 merged in [PR #65](https://github.com/Kisuul/KestrelGaming/pull/65) at `e484bdc`.
+Gauge gave technical GO at `4f6da7e`.
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/65#pullrequestreview-6083918883)
 
 The [skill](../../../../../skills/audio-chroma-harmony/SKILL.md)
 teaches a calibrated power fold into twelve classes and a
@@ -54,6 +58,10 @@ accepts independent bass evidence for inversion.
   [Fixtures](../../../../../tests/fixtures/AUDIO_CHROMA_HARMONY_GOLDENS.md)
 
 ## Next action
+
+Use the [current curriculum ledger](2026-11-17-audio-curriculum-status-r01.md) for the next module.
+
+### Review plan at submission
 
 Have Gauge check the even Nyquist and final odd-bin masses,
 the exact B-to-C seam, and both sides of the score margin.
