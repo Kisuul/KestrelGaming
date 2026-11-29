@@ -27,6 +27,7 @@
 | [Loopback latency skill #59 research](handoffs/2026-11-26-audio-loopback-latency-research-r01.md) | Active | Path timing, first and strongest arrivals, exact clocks and drift |
 | [Loopback latency skill #59 implementation and review](handoffs/2026-11-29-audio-loopback-latency-implementation-r01.md) | Active | Qualified probe peaks, paired support, and exact counter diagnostics |
 | [Voice activity skill #60 research](handoffs/2026-11-26-audio-voice-activity-research-r01.md) | Active | Decision support, speech boundaries, hysteresis and readiness |
+| [Voice activity skill #60 implementation and review](handoffs/2026-11-29-audio-voice-activity-implementation-r01.md) | Active | Confirmed boundaries, evidence readiness, gaps, and duration scoring |
 | [Formant analysis skill #61 research](handoffs/2026-11-26-audio-formant-analysis-research-r01.md) | Active | Pole conversion, LPC model support and sparse harmonics |
 | [Speech intelligibility skill #62 research](handoffs/2026-11-26-audio-speech-intelligibility-research-r01.md) | Active | Listening and recognizer scores, modulation transfer and matched references |
 | [Perceptual quality skill #63 research](handoffs/2026-11-26-audio-perceptual-quality-research-r01.md) | Active | Listening methods, error localization and aggregation |
