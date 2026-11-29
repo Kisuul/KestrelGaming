@@ -21,6 +21,7 @@
 | [Speaker alignment skill #56 research](handoffs/2026-11-26-audio-speaker-alignment-research-r01.md) | Active | Coherent crossover sums, arrival timing, delay and polarity |
 | [Speaker alignment skill #56 implementation and review](handoffs/2026-11-28-audio-speaker-alignment-implementation-r01.md) | Active | Fixed-gain comparison, shared timing and support, and combined response residuals |
 | [Spatial localization skill #57 research](handoffs/2026-11-26-audio-spatial-localization-research-r01.md) | Active | Signed pair delays, propagation bounds, narrowband and geometry ambiguity |
+| [Spatial localization skill #57 implementation and review](handoffs/2026-11-28-audio-spatial-localization-implementation-r01.md) | Active | Calibrated lag bounds, complete pair support, and position and bearing ambiguity |
 | [Surround analysis skill #58 research](handoffs/2026-11-26-audio-surround-analysis-research-r01.md) | Active | Channel identity, labeled routing probes, headroom and LFE paths |
 | [Loopback latency skill #59 research](handoffs/2026-11-26-audio-loopback-latency-research-r01.md) | Active | Path timing, first and strongest arrivals, exact clocks and drift |
 | [Voice activity skill #60 research](handoffs/2026-11-26-audio-voice-activity-research-r01.md) | Active | Decision support, speech boundaries, hysteresis and readiness |
