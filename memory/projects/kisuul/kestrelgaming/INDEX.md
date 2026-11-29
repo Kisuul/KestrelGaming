@@ -33,6 +33,7 @@
 | [Speech intelligibility skill #62 research](handoffs/2026-11-26-audio-speech-intelligibility-research-r01.md) | Active | Listening and recognizer scores, modulation transfer and matched references |
 | [Speech intelligibility skill #62 implementation and review](handoffs/2026-11-29-audio-speech-intelligibility-implementation-r01.md) | Active | Pooled word errors, aligned envelopes, and single-band modulation checks |
 | [Perceptual quality skill #63 research](handoffs/2026-11-26-audio-perceptual-quality-research-r01.md) | Active | Listening methods, error localization and aggregation |
+| [Perceptual quality skill #63 implementation and review](handoffs/2026-11-29-audio-perceptual-quality-implementation-r01.md) | Active | Error windows, mix residual power, and weighted rating support |
 | [Psychoacoustics skill #64 research](handoffs/2026-11-26-audio-psychoacoustics-research-r01.md) | Active | Calibrated level, auditory bandwidth and spectral masking |
 | [Sound classification skill #65 research](handoffs/2026-11-26-audio-sound-classification-research-r01.md) | Active | Annotation support, source partitioning, ranking and threshold scores |
 | [Source separation skill #66 research](handoffs/2026-11-26-audio-source-separation-research-r01.md) | Active | Stem assignment, gain, reconstruction and SI-SDR |
