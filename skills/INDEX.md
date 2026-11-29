@@ -66,6 +66,7 @@ are not standalone installed host plugins.
 | [audio-loopback-latency](audio-loopback-latency/SKILL.md) | Measure clocked probe returns between named taps. Check first and strongest arrivals, capture support, and repeated timing. |
 | [audio-voice-activity](audio-voice-activity/SKILL.md) | Confirm and score target speech intervals. Check evidence readiness, gaps, and error rates over common observed time. |
 | [audio-formant-analysis](audio-formant-analysis/SKILL.md) | Check LPC poles, damping bandwidths, and speech-envelope candidates on qualified frames. |
+| [audio-speech-intelligibility](audio-speech-intelligibility/SKILL.md) | Choose intelligibility evidence. Check recognizer errors, paired support, and modulation transfer. |
 | [audio-loudness-range](audio-loudness-range/SKILL.md) | EBU Tech 3342 programme LRA, gated short-term distributions, percentiles, timing and fixture verification |
 | [audio-envelope-dynamics](audio-envelope-dynamics/SKILL.md) | Select and verify attack/release amplitude and RMS envelopes, explicit time constants, per-channel linking, and compressor/expander gain-reduction control |
 | [audio-fractional-octave-rta](audio-fractional-octave-rta/SKILL.md) | Measure octave and fractional-octave band power with IEC base-10 geometry, Welch integration, per-channel levels, and explicit frequency coverage |
