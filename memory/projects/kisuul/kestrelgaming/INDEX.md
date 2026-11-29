@@ -17,6 +17,7 @@
 | [Impulse response skill #54 research](handoffs/2026-11-26-audio-impulse-response-research-r01.md) | Active | Linear support, deconvolution, spectral nulls and wrapped echoes |
 | [Impulse response skill #54 implementation and review](handoffs/2026-11-28-audio-impulse-response-implementation-r01.md) | Active | Guarded linear inversion, excitation mask, signed arrivals, and residual checks |
 | [Room acoustics skill #55 research](handoffs/2026-11-26-audio-room-acoustics-research-r01.md) | Active | Decay fit ranges, usable tail, noise-floor bias and clarity |
+| [Room acoustics skill #55 implementation and review](handoffs/2026-11-28-audio-room-acoustics-implementation-r01.md) | Active | Qualified decay fits, exact energy splits, and noise and tail checks |
 | [Speaker alignment skill #56 research](handoffs/2026-11-26-audio-speaker-alignment-research-r01.md) | Active | Coherent crossover sums, arrival timing, delay and polarity |
 | [Spatial localization skill #57 research](handoffs/2026-11-26-audio-spatial-localization-research-r01.md) | Active | Signed pair delays, propagation bounds, narrowband and geometry ambiguity |
 | [Surround analysis skill #58 research](handoffs/2026-11-26-audio-surround-analysis-research-r01.md) | Active | Channel identity, labeled routing probes, headroom and LFE paths |
