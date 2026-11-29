@@ -15,6 +15,13 @@ are not standalone installed host plugins.
 | [audio-harmonic-analysis](audio-harmonic-analysis/SKILL.md) | Measure FFT peak candidates and match them to a supplied fundamental. Check frequency error, resolution, and gate coverage. |
 | [audio-pitch-tracking](audio-pitch-tracking/SKILL.md) | Estimate monophonic pitch from fixed-support lag differences. Diagnose voicing, octave ambiguity, band edges, and sample timing. |
 | [audio-tuning-analysis](audio-tuning-analysis/SKILL.md) | Estimate a shared 12-TET tuning offset and measure labeled notes. Check circular residues, note weights, partial bias, and rate calibration. |
+| [audio-chroma-harmony](audio-chroma-harmony/SKILL.md) | Fold calibrated power into pitch classes and rank triads. Check tuning, ambiguous labels, bass, and frame readiness. |
+| [audio-event-segmentation](audio-event-segmentation/SKILL.md) | Find cuts with two-sided feature changes. Check peak readiness, gaps, coverage, and boundary accuracy. |
+| [audio-temporal-fusion](audio-temporal-fusion/SKILL.md) | Associate compatible audio events on one clock. Check fractional gates, coverage, and decision readiness. |
+| [audio-test-signals](audio-test-signals/SKILL.md) | Generate and verify clocked tones, impulses, mixtures, and sweeps. Check phase, headroom, and response tails. |
+| [audio-thd-thdn](audio-thd-thdn/SKILL.md) | Measure harmonic and residual power. Check fundamental rejection, bin assignment, and ratio references. |
+| [audio-intermodulation](audio-intermodulation/SKILL.md) | Measure two-tone mixed products and diagnose aliases, shared bins, and carrier references. |
+| [audio-noise-snr-sinad](audio-noise-snr-sinad/SKILL.md) | Integrate quiet noise and driven residuals. Check bands, spur membership, signal references, and quantizer assumptions. |
 | [audio-power-spectral-density](audio-power-spectral-density/SKILL.md) | Estimate and verify power density, window-energy normalization, Welch averaging, and Parseval integration |
 | [audio-spectral-descriptors](audio-spectral-descriptors/SKILL.md) | Measure calibrated PSD shape and adjacent-frame flux. Diagnose gain, band selection, and timing errors. |
 | [audio-cepstral-analysis](audio-cepstral-analysis/SKILL.md) | Analyze a real cepstrum and liftered log-magnitude envelope. Check FFT parity, spectral nulls, and quefrency evidence. |
@@ -26,6 +33,7 @@ are not standalone installed host plugins.
 | [audio-spectrogram-waterfall](audio-spectrogram-waterfall/SKILL.md) | Build sample-timed STFT histories, calibrated heatmaps, bounded waterfall rendering, and synthetic ridge/impulse fixtures |
 | [audio-sample-peak](audio-sample-peak/SKILL.md) | Implement channel-specific sample peaks, timestamps, rolling holds, program peaks and reference threshold diagnostics |
 | [audio-true-peak](audio-true-peak/SKILL.md) | Analyze intersample reconstruction, boundary error, oversampling and BS.1770-5 evidence; experimental reference only |
+| [audio-clipping-detection](audio-clipping-detection/SKILL.md) | Measure per-channel rail contacts, plateau runs, and float reference exceedances with exact sample support. |
 | [audio-dsp-test-fixtures](audio-dsp-test-fixtures/SKILL.md) | Generate reproducible sample-timed audio vectors, test metamorphic and callback invariants, and check independent DSP references |
 | [audio-timebase-sync](audio-timebase-sync/SKILL.md) | Keep sample-frame time exact across blocks, gap/seek epochs, fractional rate mapping and external capture/playback/UI clock anchors |
 | [audio-sample-formats](audio-sample-formats/SKILL.md) | Decode, encode and verify bounded raw PCM integer/float formats, channel layouts, valid-bit packing, scaling, quantization and byte order |
@@ -36,6 +44,9 @@ are not standalone installed host plugins.
 | [audio-cross-correlation](audio-cross-correlation/SKILL.md) | Estimate signed PCM delay with exact overlap support. Check polarity, tied peaks, and clock alignment. |
 | [audio-filter-design](audio-filter-design/SKILL.md) | Choose and verify FIR/IIR filters, band specifications, group delay, SOS stability, coefficient quantization and streaming state |
 | [audio-group-delay](audio-group-delay/SKILL.md) | Measure filter derivatives and qualified transfer slopes. Check time offsets, spectral nulls, phase branches, and aperture. |
+| [audio-transfer-response](audio-transfer-response/SKILL.md) | Measure paired H1 and H2 response. Check excitation, noise location, nulls, and delay sign. |
+| [audio-dropout-detection](audio-dropout-detection/SKILL.md) | Audit missing source frames, playout provenance, and quiet intervals with exact timing. |
+| [audio-codec-artifacts](audio-codec-artifacts/SKILL.md) | Audit codec presentation timing, aligned PCM residuals, transient spread, and band power. |
 | [audio-onset-detection](audio-onset-detection/SKILL.md) | Detect onsets from spectral flux and RMS rise. Audit peak estimates, data readiness, and event matching. |
 | [audio-beat-tracking](audio-beat-tracking/SKILL.md) | Rank tempos and align beats from clocked novelty. Check metrical ambiguity, phase, quiet spans, and timing. |
 | [audio-rhythm-analysis](audio-rhythm-analysis/SKILL.md) | Measure inter-onset intervals, beat phase, subdivision residuals, and labelled swing. Audit support and ambiguity. |
@@ -45,6 +56,8 @@ are not standalone installed host plugins.
 | [audio-vu-metering](audio-vu-metering/SKILL.md) | Calibrate and verify VU-style mean-rectified indication, 300 ms second-order needle ballistics, analog/digital alignment, sample clocks and distinct peak/RMS/loudness semantics |
 | [audio-ppm-metering](audio-ppm-metering/SKILL.md) | Distinguish historic PPM profiles from VU/true peak/loudness; verify published EBU Type IIb burst/return tests and explicitly reject unearned full standard conformance |
 | [audio-program-loudness](audio-program-loudness/SKILL.md) | BS.1770 programme LUFS/LKFS, EBU R 128 delivery analysis, M/S windows and two-stage integrated gating for labeled channel beds |
+| [audio-spl-metering](audio-spl-metering/SKILL.md) | Calibrated airborne pressure, A/C/Z weighting, Leq with interval coverage, Fast/Slow maxima, and sample peaks |
+| [audio-microphone-calibration](audio-microphone-calibration/SKILL.md) | Qualify a microphone and tap for pressure conversion. Check gain drift, field response, and uncertainty. |
 | [audio-loudness-range](audio-loudness-range/SKILL.md) | EBU Tech 3342 programme LRA, gated short-term distributions, percentiles, timing and fixture verification |
 | [audio-envelope-dynamics](audio-envelope-dynamics/SKILL.md) | Select and verify attack/release amplitude and RMS envelopes, explicit time constants, per-channel linking, and compressor/expander gain-reduction control |
 | [audio-fractional-octave-rta](audio-fractional-octave-rta/SKILL.md) | Measure octave and fractional-octave band power with IEC base-10 geometry, Welch integration, per-channel levels, and explicit frequency coverage |

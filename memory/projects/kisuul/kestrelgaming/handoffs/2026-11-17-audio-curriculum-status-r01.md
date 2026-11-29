@@ -7,25 +7,25 @@ status: active
 evidence: observed
 author: ChatGPT
 created: 2026-11-17
-updated: 2026-11-26
-sources: "Audio PR #2 at 74298e8d26a74620413aafe9c4ae201f883c9740 with 40 indexed audio skills. Gauge reviews and merged skill PRs #41, #42, #44, #47, #48, and #59 through #63. Merged research PRs #54 through #58 cover all remaining modules. Actions 45932322108 and 45924003523 record the Skill #40 and Skill #38 candidate checks."
+updated: 2026-11-28
+sources: "Audio PR #2 at ba5f1d784edfc8203322c0625cdbff2aa8a80744 with 53 indexed audio skills. Merged child PRs #65 through #77 and the linked Gauge reviews cover Skills #41 through #53. Merged research PRs #56 through #58 cover Skills #54 through #73. Actions 46213481973 validated the integrated audio branch."
 ---
 
-# Audio engineering curriculum status (2026-11-26)
+# Audio engineering curriculum status (2026-11-28)
 
 ## Summary
 
 **Task outcome:** PARTIAL
 
-**40 of 73 audio skills are accepted.** 33 modules remain. The six shared mathematics skills have their own inventory.
+**53 of 73 audio skills are accepted.** 20 modules remain. The six shared mathematics skills have their own inventory.
 
-The audio development branch is `skills/audio-dsp-core-foundation-2026-11-03`. Its inspected head `74298e8d26a74620413aafe9c4ae201f883c9740` contains Skills #1–40. Gauge reviewed Skills #31–40, and all ten child PRs merged. Skills #39 and #40 merged before Skill #38. [Skill #38 merge](https://github.com/Kisuul/KestrelGaming/pull/61) · [Skill #40 merge](https://github.com/Kisuul/KestrelGaming/pull/63)
+The audio development branch is `skills/audio-dsp-core-foundation-2026-11-03`. Its inspected head `ba5f1d784edfc8203322c0625cdbff2aa8a80744` contains Skills #1–53. Gauge reviewed Skills #41–53, and their child PRs merged into the audio branch. Microphone calibration was the latest merge. [Skill #53 merge](https://github.com/Kisuul/KestrelGaming/pull/77)
 
-**Next is Skill #41, `audio-chroma-harmony`.** [Skill #41 research](2026-11-26-audio-chroma-harmony-research-r01.md)
+**Next is Skill #54, `audio-impulse-response`.** [Skill #54 research](2026-11-26-audio-impulse-response-research-r01.md)
 
 Keep [umbrella PR #2](https://github.com/Kisuul/KestrelGaming/pull/2) open until all 73 modules are complete, independent review and the combined branch's acceptance checks have passed, and the owner explicitly authorizes merging into `main`. Reviewed child PRs target the audio development branch. [Owner decision](../2026-11-04-audio-curriculum-full-completion-gate-r01.md)
 
-## Accepted inventory (40)
+## Accepted inventory (53)
 
 The inventory follows the catalog at the inspected development head and the owner's acceptance decisions. [Audio skill catalog](../../../../../skills/INDEX.md)
 
@@ -69,35 +69,56 @@ The inventory follows the catalog at the inspected development head and the owne
 38. [`audio-rhythm-analysis`](../../../../../skills/audio-rhythm-analysis/SKILL.md)
 39. [`audio-pitch-tracking`](../../../../../skills/audio-pitch-tracking/SKILL.md)
 40. [`audio-tuning-analysis`](../../../../../skills/audio-tuning-analysis/SKILL.md)
+41. [`audio-chroma-harmony`](../../../../../skills/audio-chroma-harmony/SKILL.md)
+42. [`audio-event-segmentation`](../../../../../skills/audio-event-segmentation/SKILL.md)
+43. [`audio-temporal-fusion`](../../../../../skills/audio-temporal-fusion/SKILL.md)
+44. [`audio-test-signals`](../../../../../skills/audio-test-signals/SKILL.md)
+45. [`audio-thd-thdn`](../../../../../skills/audio-thd-thdn/SKILL.md)
+46. [`audio-intermodulation`](../../../../../skills/audio-intermodulation/SKILL.md)
+47. [`audio-noise-snr-sinad`](../../../../../skills/audio-noise-snr-sinad/SKILL.md)
+48. [`audio-transfer-response`](../../../../../skills/audio-transfer-response/SKILL.md)
+49. [`audio-clipping-detection`](../../../../../skills/audio-clipping-detection/SKILL.md)
+50. [`audio-dropout-detection`](../../../../../skills/audio-dropout-detection/SKILL.md)
+51. [`audio-codec-artifacts`](../../../../../skills/audio-codec-artifacts/SKILL.md)
+52. [`audio-spl-metering`](../../../../../skills/audio-spl-metering/SKILL.md)
+53. [`audio-microphone-calibration`](../../../../../skills/audio-microphone-calibration/SKILL.md)
 
-## Pending inventory (33)
+## Pending inventory (20)
 
-Foundations, levels and dynamics, spectra and frequency-domain analysis, and oscilloscopes and phase are complete. Research handoffs are merged for all 33 remaining modules.
-[Skills #41–43](https://github.com/Kisuul/KestrelGaming/pull/54) · [#44–51](https://github.com/Kisuul/KestrelGaming/pull/55) · [#52–59](https://github.com/Kisuul/KestrelGaming/pull/56) · [#60–67](https://github.com/Kisuul/KestrelGaming/pull/57) · [#68–73](https://github.com/Kisuul/KestrelGaming/pull/58)
+Each remaining module has a research handoff on the audio branch. [Research for #54–59](https://github.com/Kisuul/KestrelGaming/pull/56) · [#60–67](https://github.com/Kisuul/KestrelGaming/pull/57) · [#68–73](https://github.com/Kisuul/KestrelGaming/pull/58)
 
-### Temporal and music structure (3 pending)
+### Acoustics and spatial measurements (6 pending)
 
-`audio-chroma-harmony`, `audio-event-segmentation`, `audio-temporal-fusion`.
-
-### Quality and distortion diagnostics (8 pending)
-
-`audio-test-signals`, `audio-thd-thdn`, `audio-intermodulation`, `audio-noise-snr-sinad`, `audio-transfer-response`, `audio-clipping-detection`, `audio-dropout-detection`, `audio-codec-artifacts`.
-
-### Acoustics and spatial measurements (8 pending)
-
-`audio-spl-metering`, `audio-microphone-calibration`, `audio-impulse-response`, `audio-room-acoustics`, `audio-speaker-alignment`, `audio-spatial-localization`, `audio-surround-analysis`, `audio-loopback-latency`.
+54. [`audio-impulse-response`](2026-11-26-audio-impulse-response-research-r01.md)
+55. [`audio-room-acoustics`](2026-11-26-audio-room-acoustics-research-r01.md)
+56. [`audio-speaker-alignment`](2026-11-26-audio-speaker-alignment-research-r01.md)
+57. [`audio-spatial-localization`](2026-11-26-audio-spatial-localization-research-r01.md)
+58. [`audio-surround-analysis`](2026-11-26-audio-surround-analysis-research-r01.md)
+59. [`audio-loopback-latency`](2026-11-26-audio-loopback-latency-research-r01.md)
 
 ### Speech, perception, and intelligent analysis (8 pending)
 
-`audio-voice-activity`, `audio-formant-analysis`, `audio-speech-intelligibility`, `audio-perceptual-quality`, `audio-psychoacoustics`, `audio-sound-classification`, `audio-source-separation`, `audio-denoising-evaluation`.
+60. [`audio-voice-activity`](2026-11-26-audio-voice-activity-research-r01.md)
+61. [`audio-formant-analysis`](2026-11-26-audio-formant-analysis-research-r01.md)
+62. [`audio-speech-intelligibility`](2026-11-26-audio-speech-intelligibility-research-r01.md)
+63. [`audio-perceptual-quality`](2026-11-26-audio-perceptual-quality-research-r01.md)
+64. [`audio-psychoacoustics`](2026-11-26-audio-psychoacoustics-research-r01.md)
+65. [`audio-sound-classification`](2026-11-26-audio-sound-classification-research-r01.md)
+66. [`audio-source-separation`](2026-11-26-audio-source-separation-research-r01.md)
+67. [`audio-denoising-evaluation`](2026-11-26-audio-denoising-evaluation-research-r01.md)
 
 ### Validation, visualization, and infrastructure (6 pending)
 
-`audio-reference-validation`, `audio-measurement-uncertainty`, `audio-visualization-integrity`, `audio-color-scale-design`, `audio-realtime-integration`, `audio-offline-analysis`.
+68. [`audio-reference-validation`](2026-11-26-audio-reference-validation-research-r01.md)
+69. [`audio-measurement-uncertainty`](2026-11-26-audio-measurement-uncertainty-research-r01.md)
+70. [`audio-visualization-integrity`](2026-11-26-audio-visualization-integrity-research-r01.md)
+71. [`audio-color-scale-design`](2026-11-26-audio-color-scale-design-research-r01.md)
+72. [`audio-realtime-integration`](2026-11-26-audio-realtime-integration-research-r01.md)
+73. [`audio-offline-analysis`](2026-11-26-audio-offline-analysis-research-r01.md)
 
 ## Evidence
 
-Gauge reviewed these candidate heads. Their child PRs merged into the audio development branch.
+Gauge reviewed these candidate heads. Their child PRs merged into the audio development branch. Each review records its own tested base and disposition.
 
 | Skill | Reviewed head | Gauge review | Merged PR |
 | --- | --- | --- | --- |
@@ -117,7 +138,22 @@ Gauge reviewed these candidate heads. Their child PRs merged into the audio deve
 | 38 `audio-rhythm-analysis` | `9164a71` | [Review](https://github.com/Kisuul/KestrelGaming/pull/61#pullrequestreview-6083187203) | [PR #61](https://github.com/Kisuul/KestrelGaming/pull/61) |
 | 39 `audio-pitch-tracking` | `da451f6` | [Review](https://github.com/Kisuul/KestrelGaming/pull/62#pullrequestreview-6082782114) | [PR #62](https://github.com/Kisuul/KestrelGaming/pull/62) |
 | 40 `audio-tuning-analysis` | `b66ae0b` | [Review](https://github.com/Kisuul/KestrelGaming/pull/63#pullrequestreview-6082965894) | [PR #63](https://github.com/Kisuul/KestrelGaming/pull/63) |
+| 41 `audio-chroma-harmony` | `4f6da7e` | [Review](https://github.com/Kisuul/KestrelGaming/pull/65#pullrequestreview-6083918883) | [PR #65](https://github.com/Kisuul/KestrelGaming/pull/65) |
+| 42 `audio-event-segmentation` | `9feeb4a` | [Review](https://github.com/Kisuul/KestrelGaming/pull/66#pullrequestreview-6084337546) | [PR #66](https://github.com/Kisuul/KestrelGaming/pull/66) |
+| 43 `audio-temporal-fusion` | `4997d9a` | [Review](https://github.com/Kisuul/KestrelGaming/pull/67#pullrequestreview-6085402719) | [PR #67](https://github.com/Kisuul/KestrelGaming/pull/67) |
+| 44 `audio-test-signals` | `d33f4c5` | [Review](https://github.com/Kisuul/KestrelGaming/pull/68#pullrequestreview-6093112472) | [PR #68](https://github.com/Kisuul/KestrelGaming/pull/68) |
+| 45 `audio-thd-thdn` | `c2fb212` | [Review](https://github.com/Kisuul/KestrelGaming/pull/69#pullrequestreview-6093547198) | [PR #69](https://github.com/Kisuul/KestrelGaming/pull/69) |
+| 46 `audio-intermodulation` | `d81b24f` | [Review](https://github.com/Kisuul/KestrelGaming/pull/70#pullrequestreview-6094177659) | [PR #70](https://github.com/Kisuul/KestrelGaming/pull/70) |
+| 47 `audio-noise-snr-sinad` | `2e2023b` | [Review](https://github.com/Kisuul/KestrelGaming/pull/71#pullrequestreview-6094725933) | [PR #71](https://github.com/Kisuul/KestrelGaming/pull/71) |
+| 48 `audio-transfer-response` | `b88d717` | [Review](https://github.com/Kisuul/KestrelGaming/pull/72#pullrequestreview-6095728698) | [PR #72](https://github.com/Kisuul/KestrelGaming/pull/72) |
+| 49 `audio-clipping-detection` | `eca3c12` | [Review](https://github.com/Kisuul/KestrelGaming/pull/73#pullrequestreview-6095842230) | [PR #73](https://github.com/Kisuul/KestrelGaming/pull/73) |
+| 50 `audio-dropout-detection` | `ef5c76f` | [Review](https://github.com/Kisuul/KestrelGaming/pull/74#pullrequestreview-6099391601) | [PR #74](https://github.com/Kisuul/KestrelGaming/pull/74) |
+| 51 `audio-codec-artifacts` | `e92c95b` | [Review](https://github.com/Kisuul/KestrelGaming/pull/75#pullrequestreview-6100481419) | [PR #75](https://github.com/Kisuul/KestrelGaming/pull/75) |
+| 52 `audio-spl-metering` | `8044a6e` | [Review](https://github.com/Kisuul/KestrelGaming/pull/76#pullrequestreview-6100647176) | [PR #76](https://github.com/Kisuul/KestrelGaming/pull/76) |
+| 53 `audio-microphone-calibration` | `95451cf` | [Review](https://github.com/Kisuul/KestrelGaming/pull/77#pullrequestreview-6100983758) | [PR #77](https://github.com/Kisuul/KestrelGaming/pull/77) |
 
+- The integrated 53-skill branch at `ba5f1d7` passed structural validation and the repository test suite. [Integrated CI](https://github.com/Kisuul/KestrelGaming/actions/runs/46213481973)
+- Skills #48 and #50 merged before #47 and #49, respectively. Gauge scoped the two integration reviews to the earlier bases. The integrated run above covers all four skills.
 - The documentation update over `74298e8` passed structural validation and all 1,078 local repository tests with all 40 skills present.
 - Structural validation and 1,050 tests passed on the Skill #40 candidate `b66ae0b`. The Skill #38 check passed 1,026 tests before its merge onto the branch that included Skills #39 and #40. [Skill #40 CI](https://github.com/Kisuul/KestrelGaming/actions/runs/45932322108) · [Skill #38 CI](https://github.com/Kisuul/KestrelGaming/actions/runs/45924003523)
 - Structural validation and all 800 repository tests passed on the reviewed Skill #30 candidate `80d9060`. [Skill #30 CI](https://github.com/Kisuul/KestrelGaming/actions/runs/44864874896)
@@ -126,7 +162,7 @@ Gauge reviewed these candidate heads. Their child PRs merged into the audio deve
 
 ## Next action
 
-Prepare Skill #41 from the [chroma and harmony research](2026-11-26-audio-chroma-harmony-research-r01.md). Use a child PR on the audio development branch for implementation and independent review.
+Prepare Skill #54 from the [impulse response research](2026-11-26-audio-impulse-response-research-r01.md). Use a child PR on the audio development branch for implementation and independent review.
 
 Update this ledger, the project index, and PR #2's description when the owner accepts another skill. Keep test results tied to the revision checked.
 
