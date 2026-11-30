@@ -148,6 +148,14 @@ when the task calls for it.
 [Reference](../scripts/reference_realtime_integration.py) ·
 [Regression checks](../../../tests/test_audio_realtime_integration.py)
 
+Run the focused test from the repository root. It loads the
+related reference modules used by the fixture.
+[Reference fixture instructions](../../INDEX.md#run-audio-reference-fixtures)
+
+```sh
+python3 -m unittest discover -s tests -p 'test_audio_realtime_integration.py' -v
+```
+
 Supply one invocation's observed timestamps on a named clock.
 The reference evaluates nominal duration, execution cost,
 start delay, and deadline margin with exact rational

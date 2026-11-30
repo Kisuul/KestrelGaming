@@ -45,6 +45,7 @@ def _frame(segment, window, fs, nfft, scaling, origin_sample, total, square):
     weights = [v*w for v, w in zip(segment, window)]
     if any(not math.isfinite(v) for v in weights):
         raise ValueError("windowing resulted in nonfinite samples")
+    scale = total if scaling == "amplitude" else math.sqrt(fs * square)
     values = []
     for k in range(nfft//2 + 1):
         z = sum(
@@ -53,9 +54,13 @@ def _frame(segment, window, fs, nfft, scaling, origin_sample, total, square):
         )
         factor = 1 if k == 0 or (nfft % 2 == 0 and k == nfft//2) else 2
         if scaling == "amplitude":
-            values.append(factor*abs(z)/total)
+            values.append(factor * abs(z) / scale)
         else:
-            values.append(factor*abs(z)**2/(fs*square))
+            scaled_magnitude = abs(z) / scale
+            power = factor * scaled_magnitude * scaled_magnitude
+            if not math.isfinite(power):
+                raise OverflowError("PSD result is outside the finite binary64 range")
+            values.append(power)
     center = origin_sample + (m - 1) / 2
     return {
         "start_sample": origin_sample,

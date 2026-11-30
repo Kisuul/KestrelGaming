@@ -133,6 +133,23 @@ For PixiJS tasks, **load [pixijs](pixijs/SKILL.md) first**; it routes to the spe
 | [pixijs-scene-text](pixijs-scene-text/SKILL.md) | Canvas text, BitmapText, HTMLText, and styles |
 | [pixijs-ticker](pixijs-ticker/SKILL.md) | Animation tick callbacks, delta time, and FPS control |
 
+## Run audio reference fixtures
+
+Keep the repository checkout together. Find the test file in
+the reference contract or its validation cases. Run that test
+from the repository root with the
+[validation interpreter](../README.md#validate). The test supplies
+the import paths for the sibling reference modules it uses.
+Run this command for the offline-analysis fixture.
+
+```sh
+python3 -m unittest discover -s tests -p 'test_audio_offline_analysis.py' -v
+```
+
+Run the full repository suite if a focused test is unavailable
+or the check crosses skills. Use the engineering contracts when
+implementing the method in another language.
+
 Add future procedures here as they become useful. Keep project-specific recipes
 explicit about their applicability and verified revision. A skill may suggest a
 method; it does not supply permission to execute it or override project instructions.

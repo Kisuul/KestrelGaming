@@ -54,9 +54,9 @@ examples beyond those cases are not silently counted as executable coverage.
 
 ## Verification and falsifiable skill evaluation
 
-Repository checks are dependency-free Python 3.9+ source; the completion run used
-CPython 3.12.14 on Linux, and the 2026-11-23 acceptance re-run used CPython 3.12.11
-and 3.14.4 on Windows. Other interpreter versions and backends are unverified.
+Use the [repository validation runtime](../README.md#validate) for the full suite.
+The math completion run used CPython 3.12.14 on Linux. The 2026-11-23 acceptance
+re-run used CPython 3.12.11 and 3.14.4 on Windows.
 
 ```sh
 python3 tools/validate_seed.py

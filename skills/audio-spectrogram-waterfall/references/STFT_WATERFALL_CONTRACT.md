@@ -59,6 +59,13 @@ The dependency-free [reference STFT](../scripts/reference_stft.py) computes comp
 
 In PSD mode, `fs*sum(w²)` must be finite and strictly positive after floating evaluation. Reject overflowing or underflowed normalization before division, as in the [PSD range contract](../../audio-power-spectral-density/references/PSD_CALIBRATION.md); a numerical range failure is not a valid silent frame. This denominator check does not make the reference a general wide-dynamic-range implementation. Seconds and other floating convenience coordinates must also be representable in the selected backend.
 
+In PSD mode, divide the DFT magnitude by the square root of
+the normalization before squaring. This keeps the periodogram
+and the chunked STFT on the same power scale for the window
+scaling fixture. Use the sample evidence and the calculation
+range when interpreting a zero result.
+[Window-scale fixture](../../audio-power-spectral-density/references/PSD_CALIBRATION.md#edge-cases-and-limitations)
+
 The reference does **not** implement an application waterfall widget, callback interruption/gap detector, GPU rendering, inverse STFT, or physical instrument calibration. Those remain target-app verification requirements.
 
 References: [SciPy ShortTimeFFT](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.ShortTimeFFT.html), [ShortTimeFFT.spectrogram](https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.ShortTimeFFT.spectrogram.html), and [Spectral Audio Signal Processing](https://www.dsprelated.com/freebooks/sasp/).
