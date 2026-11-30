@@ -68,6 +68,7 @@ are not standalone installed host plugins.
 | [audio-formant-analysis](audio-formant-analysis/SKILL.md) | Check LPC poles, damping bandwidths, and speech-envelope candidates on qualified frames. |
 | [audio-speech-intelligibility](audio-speech-intelligibility/SKILL.md) | Choose intelligibility evidence. Check recognizer errors, paired support, and modulation transfer. |
 | [audio-perceptual-quality](audio-perceptual-quality/SKILL.md) | Choose a listening method or predictor. Check paired error windows, downmix power, and rating weights. |
+| [audio-psychoacoustics](audio-psychoacoustics/SKILL.md) | Distinguish calibrated levels and perceptual models. Check auditory bandwidth, filter-weighted noise, and SNR. |
 | [audio-loudness-range](audio-loudness-range/SKILL.md) | EBU Tech 3342 programme LRA, gated short-term distributions, percentiles, timing and fixture verification |
 | [audio-envelope-dynamics](audio-envelope-dynamics/SKILL.md) | Select and verify attack/release amplitude and RMS envelopes, explicit time constants, per-channel linking, and compressor/expander gain-reduction control |
 | [audio-fractional-octave-rta](audio-fractional-octave-rta/SKILL.md) | Measure octave and fractional-octave band power with IEC base-10 geometry, Welch integration, per-channel levels, and explicit frequency coverage |
