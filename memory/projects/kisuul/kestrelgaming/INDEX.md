@@ -128,6 +128,7 @@
 | [Visualization integrity skill #70 research](handoffs/2026-11-26-audio-visualization-integrity-research-r01.md) | Active | Display support, transient extrema, gaps, and density rebinning |
 | [Visualization integrity skill #70 implementation and review](handoffs/2026-11-29-audio-visualization-integrity-implementation-r01.md) | Active | Waveform support, gap-aware paths, cursor geometry, and linear spectral coverage |
 | [Color scale design skill #71 research](handoffs/2026-11-26-audio-color-scale-design-research-r01.md) | Active | Range, palette semantics, availability cues, and contrast |
+| [Color scale design skill #71 implementation and review](handoffs/2026-11-29-audio-color-scale-design-implementation-r01.md) | Active | Shared ranges, clipping and floor states, phase seams, and sRGB contrast |
 | [Real-time integration skill #72 research](handoffs/2026-11-26-audio-realtime-integration-research-r01.md) | Active | Callback deadlines, bounded queues, and analysis coverage |
 | [Offline analysis skill #73 research](handoffs/2026-11-26-audio-offline-analysis-research-r01.md) | Active | Chunk state, crop support, convolution tails, and reduction |
 
