@@ -76,6 +76,7 @@ are not standalone installed host plugins.
 | [audio-measurement-uncertainty](audio-measurement-uncertainty/SKILL.md) | Build audio uncertainty budgets with shared calibration, signed sensitivities, covariance, and coverage. |
 | [audio-visualization-integrity](audio-visualization-integrity/SKILL.md) | Preserve waveform extrema, gap support, cursor coordinates, and linear power through display projection. |
 | [audio-color-scale-design](audio-color-scale-design/SKILL.md) | Choose audio palette mappings and shared ranges. Preserve data states and check adjacent-color contrast. |
+| [audio-realtime-integration](audio-realtime-integration/SKILL.md) | Budget callback deadlines and bound analysis handoffs. Verify source gaps and terminal delivery coverage. |
 | [audio-loudness-range](audio-loudness-range/SKILL.md) | EBU Tech 3342 programme LRA, gated short-term distributions, percentiles, timing and fixture verification |
 | [audio-envelope-dynamics](audio-envelope-dynamics/SKILL.md) | Select and verify attack/release amplitude and RMS envelopes, explicit time constants, per-channel linking, and compressor/expander gain-reduction control |
 | [audio-fractional-octave-rta](audio-fractional-octave-rta/SKILL.md) | Measure octave and fractional-octave band power with IEC base-10 geometry, Welch integration, per-channel levels, and explicit frequency coverage |
