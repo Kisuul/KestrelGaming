@@ -122,6 +122,7 @@
 | [Codec artifacts skill #51 research](handoffs/2026-11-26-audio-codec-artifacts-research-r01.md) | Active | Presentation alignment, codec trim, transient residuals, and controlled comparisons |
 | [Codec artifacts skill #51 implementation and review](handoffs/2026-11-28-audio-codec-artifacts-implementation-r01.md) | Archived | Accepted in PR #75. Presentation trim, exact shifted support, transient residuals, and matched band power |
 | [Reference validation skill #68 research](handoffs/2026-11-26-audio-reference-validation-research-r01.md) | Active | Independent oracles, FFT parity, tolerance, and zero padding |
+| [Reference validation skill #68 implementation and review](handoffs/2026-11-29-audio-reference-validation-implementation-r01.md) | Active | Exact checkpoints, independent spectrum anchors, tolerance boundaries, and fault controls |
 | [Measurement uncertainty skill #69 research](handoffs/2026-11-26-audio-measurement-uncertainty-research-r01.md) | Active | Budget inputs, common calibration, covariance, and expanded uncertainty |
 | [Visualization integrity skill #70 research](handoffs/2026-11-26-audio-visualization-integrity-research-r01.md) | Active | Display support, transient extrema, gaps, and density rebinning |
 | [Color scale design skill #71 research](handoffs/2026-11-26-audio-color-scale-design-research-r01.md) | Active | Range, palette semantics, availability cues, and contrast |
