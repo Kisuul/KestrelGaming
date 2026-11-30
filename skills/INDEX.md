@@ -73,6 +73,7 @@ are not standalone installed host plugins.
 | [audio-source-separation](audio-source-separation/SKILL.md) | Qualify stems and mixture support. Check source identity, SI-SDR, gain, and raw reconstruction. |
 | [audio-denoising-evaluation](audio-denoising-evaluation/SKILL.md) | Compare noise reduction with target loss, residual distortion, delay, and perceptual evidence. |
 | [audio-reference-validation](audio-reference-validation/SKILL.md) | Choose independent measurement evidence and report the first divergence in support, scale, or output values. |
+| [audio-measurement-uncertainty](audio-measurement-uncertainty/SKILL.md) | Build audio uncertainty budgets with shared calibration, signed sensitivities, covariance, and coverage. |
 | [audio-loudness-range](audio-loudness-range/SKILL.md) | EBU Tech 3342 programme LRA, gated short-term distributions, percentiles, timing and fixture verification |
 | [audio-envelope-dynamics](audio-envelope-dynamics/SKILL.md) | Select and verify attack/release amplitude and RMS envelopes, explicit time constants, per-channel linking, and compressor/expander gain-reduction control |
 | [audio-fractional-octave-rta](audio-fractional-octave-rta/SKILL.md) | Measure octave and fractional-octave band power with IEC base-10 geometry, Welch integration, per-channel levels, and explicit frequency coverage |

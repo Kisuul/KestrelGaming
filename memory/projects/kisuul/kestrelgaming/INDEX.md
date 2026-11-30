@@ -124,6 +124,7 @@
 | [Reference validation skill #68 research](handoffs/2026-11-26-audio-reference-validation-research-r01.md) | Active | Independent oracles, FFT parity, tolerance, and zero padding |
 | [Reference validation skill #68 implementation and review](handoffs/2026-11-29-audio-reference-validation-implementation-r01.md) | Active | Exact checkpoints, independent spectrum anchors, tolerance boundaries, and fault controls |
 | [Measurement uncertainty skill #69 research](handoffs/2026-11-26-audio-measurement-uncertainty-research-r01.md) | Active | Budget inputs, common calibration, covariance, and expanded uncertainty |
+| [Measurement uncertainty skill #69 implementation and review](handoffs/2026-11-29-audio-measurement-uncertainty-implementation-r01.md) | Active | Linear covariance budgets, shared calibration, repeat means, and coverage reporting |
 | [Visualization integrity skill #70 research](handoffs/2026-11-26-audio-visualization-integrity-research-r01.md) | Active | Display support, transient extrema, gaps, and density rebinning |
 | [Color scale design skill #71 research](handoffs/2026-11-26-audio-color-scale-design-research-r01.md) | Active | Range, palette semantics, availability cues, and contrast |
 | [Real-time integration skill #72 research](handoffs/2026-11-26-audio-realtime-integration-research-r01.md) | Active | Callback deadlines, bounded queues, and analysis coverage |
