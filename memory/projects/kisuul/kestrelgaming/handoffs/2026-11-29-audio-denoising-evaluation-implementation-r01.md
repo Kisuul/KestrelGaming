@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-denoising-evaluation-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base 1328112805d982af0c01b717722b8410acb4b565, Ven's research and Gauge's audit in PR #57, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base 1328112805d982af0c01b717722b8410acb4b565, Ven's research and Gauge's audit in PR #57, and the executed checks below. PR #91 merged at e7f4c8d19f77e560e810184b3f284cdb5e166ef0. Gauge review 6106002571 at 4ee175c8e1e983192551e15a9258c50dad29e291."
 ---
 
 # Denoising evaluation skill #67 implementation and review
@@ -45,7 +45,17 @@ keeps raw basis fits and noise-only power visible.
   with planted coefficients. Indexed lookup agreed on 600
   signed coverage cases, including 56 with complete support.
 
+## Acceptance
+
+PR #91 merged on the audio branch at `e7f4c8d19f77e560e810184b3f284cdb5e166ef0`. Gauge reviewed `4ee175c8e1e983192551e15a9258c50dad29e291` after the merge and recommended retaining the merged revision.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/91#pullrequestreview-6106002571) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/91)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Check the raw mixture gate with mean removal selected. Review
 the correlated basis, the determinant floor, the measured

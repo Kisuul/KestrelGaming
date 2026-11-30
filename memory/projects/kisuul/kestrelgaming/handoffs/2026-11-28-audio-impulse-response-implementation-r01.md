@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-28-audio-impulse-response-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-28
-updated: 2026-11-28
-sources: "Audio base at 820289ed112d22f775d31fb0fbae8380753e06b8, Ven's merged research in PR #56, Gauge's research review, and the executed fixture, oracle, and mutation checks below."
+updated: 2026-11-30
+sources: "Audio base at 820289ed112d22f775d31fb0fbae8380753e06b8, Ven's merged research in PR #56, Gauge's research review, and the executed fixture, oracle, and mutation checks below. PR #78 merged at 922d562bf29ff0d8ae4bcf501748e327aacd9c97. Gauge review 6101377922 at 8bedabbe58d5bcb428ec83db71f74543c3426093."
 ---
 
 # Impulse response skill #54 implementation and review
@@ -55,7 +55,17 @@ strongest signed tap with their time reference.
   Exact rational arithmetic has a data-dependent
   offline cost.
 
+## Acceptance
+
+Gauge reviewed implementation head `8bedabbe58d5bcb428ec83db71f74543c3426093`. PR #78 merged on the audio branch at `922d562bf29ff0d8ae4bcf501748e327aacd9c97`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/78#pullrequestreview-6101377922) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/78)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can replay the 45-frame fixture and check both
 signed arrivals. Compare the full inverse grid and

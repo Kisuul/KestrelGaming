@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-reference-validation-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base e7f4c8d19f77e560e810184b3f284cdb5e166ef0, Ven's research and Gauge's audit in PR #58, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base e7f4c8d19f77e560e810184b3f284cdb5e166ef0, Ven's research and Gauge's audit in PR #58, and the executed checks below. PR #92 merged at 69b5a7cc976be0e1d9fcbabd83d8dc8ea65413cc. Gauge review 6106128217 at 84eeedfcaa7b8380edca23702d0722b0ac5f5340."
 ---
 
 # Reference validation skill #68 implementation and review
@@ -47,7 +47,17 @@ implementations with independent expected values.
   square and per-bin values agreed with SciPy 1.17.0 and
   NumPy 2.3.5 under the declared options.
 
+## Acceptance
+
+Gauge reviewed implementation head `84eeedfcaa7b8380edca23702d0722b0ac5f5340`. PR #92 merged on the audio branch at `69b5a7cc976be0e1d9fcbabd83d8dc8ea65413cc`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/92#pullrequestreview-6106128217) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/92)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can replay the order and tolerance checks, the odd top
 bin, the padded-length denominator, and the swapped-bin case.

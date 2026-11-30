@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-speech-intelligibility-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base bf7ad0daad0f81b5b8b3a779d3c99049f83e4b27, Ven's research and Gauge's follow-up in PR #57, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base bf7ad0daad0f81b5b8b3a779d3c99049f83e4b27, Ven's research and Gauge's follow-up in PR #57, and the executed checks below. PR #86 merged at d642186bf88ec02bf24467c65ab07222219784b1. Gauge review 6105236512 at f416d78b7a061fe5dd3151417939f6172984724d."
 ---
 
 # Speech intelligibility skill #62 implementation and review
@@ -60,7 +60,17 @@ label the reference and hypothesis explicitly.
   $0.29575827806$.
   [Fixture values](../../../../../skills/audio-speech-intelligibility/references/VALIDATION_CASES.md)
 
+## Acceptance
+
+Gauge reviewed implementation head `f416d78b7a061fe5dd3151417939f6172984724d`. PR #86 merged on the audio branch at `d642186bf88ec02bf24467c65ab07222219784b1`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/86#pullrequestreview-6105236512) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/86)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can reverse the two WER inputs,
 repeat the tied alignment and pooled

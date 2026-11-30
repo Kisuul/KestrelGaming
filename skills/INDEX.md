@@ -4,6 +4,9 @@ These are reusable Kestrel procedures, stored centrally. Read the description an
 load only the matching `SKILL.md`. They depend on the surrounding repository and
 are not standalone installed host plugins.
 
+See the [audio curriculum ledger](../memory/projects/kisuul/kestrelgaming/handoffs/2026-11-17-audio-curriculum-status-r01.md)
+for the numbered DSP inventory and pack review.
+
 | Skill | Trigger |
 | --- | --- |
 | [kestrel-recall](kestrel-recall/SKILL.md) | Begin or resume a project task; retrieve relevant shared context |

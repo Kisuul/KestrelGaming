@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-color-scale-design-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base d06a4e9dd7ac50105ebc54247fd3670aed9150f7, Ven's #71 research, Gauge's PR #58 audit, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base d06a4e9dd7ac50105ebc54247fd3670aed9150f7, Ven's #71 research, Gauge's PR #58 audit, and the executed checks below. PR #95 merged at 537a163f5158bc5abee2d8d10eabb1147a1ce309. Gauge review 6107516771 at cbe06867535ec910f81f7bf2b97e994ed5f74e06."
 ---
 
 # Color scale design skill #71 implementation and review
@@ -44,7 +44,17 @@ and applies the selected threshold before formatting the ratio.
   bisection calculation checked 1,272 RGB8 contrast pairs.
   All decisions at 3:1 and 4.5:1 agreed.
 
+## Acceptance
+
+Gauge reviewed implementation head `cbe06867535ec910f81f7bf2b97e994ed5f74e06`. PR #95 merged on the audio branch at `537a163f5158bc5abee2d8d10eabb1147a1ce309`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/95#pullrequestreview-6107516771) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/95)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can replay the adaptive comparison, the exact range
 endpoints, the two seam neighbors, and the contrast pairs

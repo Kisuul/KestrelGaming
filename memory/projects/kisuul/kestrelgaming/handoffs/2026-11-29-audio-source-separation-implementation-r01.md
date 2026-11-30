@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-source-separation-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base 08b48c85466ced51355fa2ec8f0e7c367676507c, Ven's research and Gauge's audit in PR #57, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base 08b48c85466ced51355fa2ec8f0e7c367676507c, Ven's research and Gauge's audit in PR #57, and the executed checks below. PR #90 merged at 1328112805d982af0c01b717722b8410acb4b565. Gauge review 6105832805 at fccbeb40cbcb122a5ceb3342a28d281a59c194bf."
 ---
 
 # Source separation skill #66 implementation and review
@@ -52,7 +52,17 @@ whole unit and its diagnostic windows.
   600 signed coverage cases, including
   117 complete paired supports.
 
+## Acceptance
+
+Gauge reviewed implementation head `fccbeb40cbcb122a5ceb3342a28d281a59c194bf`. PR #90 merged on the audio branch at `1328112805d982af0c01b717722b8410acb4b565`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/90#pullrequestreview-6105832805) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/90)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can audit the switched stems,
 a tied or rectangular assignment, both

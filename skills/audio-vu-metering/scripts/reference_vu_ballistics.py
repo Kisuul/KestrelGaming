@@ -117,5 +117,3 @@ def expected_unit_step(seconds: float) -> float:
     zeta = damping_ratio_for_overshoot()
     omega = _omega_n_for_rise(zeta, VU_RISE_SECONDS)
     return _unit_step(omega*t, zeta)
-
-

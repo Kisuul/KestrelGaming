@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-28-audio-speaker-alignment-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-28
-updated: 2026-11-28
-sources: "Audio base at ba0bff0217e4aed4b4ecba0697782da7548bbace, Ven's research and Gauge's research review in PR #56, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base at ba0bff0217e4aed4b4ecba0697782da7548bbace, Ven's research and Gauge's research review in PR #56, and the executed checks below. PR #80 merged at 5558245c300d624b75f42ba5ae004927e38160b6. Gauge review 6101855009 at d1095990e86dee3b4b3f829ced0e2d3b6ab7cdaa."
 ---
 
 # Speaker alignment skill #56 implementation and review
@@ -54,7 +54,17 @@ response on the same reference.
   evidence of window coverage, losing the stored
   advance, and reversing the residual.
 
+## Acceptance
+
+Gauge reviewed implementation head `d1095990e86dee3b4b3f829ced0e2d3b6ab7cdaa`. PR #80 merged on the audio branch at `5558245c300d624b75f42ba5ae004927e38160b6`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/80#pullrequestreview-6101855009) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/80)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can compare the 100 Hz tie with the ranking
 over 50, 100, and 150 Hz. Reproduce the 240-frame

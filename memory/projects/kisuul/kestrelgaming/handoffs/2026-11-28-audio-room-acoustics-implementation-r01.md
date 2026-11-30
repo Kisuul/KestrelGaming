@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-28-audio-room-acoustics-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-28
-updated: 2026-11-28
-sources: "Audio base at 922d562bf29ff0d8ae4bcf501748e327aacd9c97, Ven's research and Gauge's research review in PR #56, and the executed fixture and oracle checks below."
+updated: 2026-11-30
+sources: "Audio base at 922d562bf29ff0d8ae4bcf501748e327aacd9c97, Ven's research and Gauge's research review in PR #56, and the executed fixture and oracle checks below. PR #79 merged at ba0bff0217e4aed4b4ecba0697782da7548bbace. Gauge review 6101748127 at 8243660876f89c06dac6bfcc2f061e71e31aedff."
 ---
 
 # Room acoustics skill #55 implementation and review
@@ -53,7 +53,17 @@ qualifications and sample support.
   115,200 frames across 113 blocks. The reference
   recovered 0.600 s in all three decay ranges.
 
+## Acceptance
+
+Gauge reviewed implementation head `8243660876f89c06dac6bfcc2f061e71e31aedff`. PR #79 merged on the audio branch at `ba0bff0217e4aed4b4ecba0697782da7548bbace`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/79#pullrequestreview-6101748127) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/79)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can compare the two-slope fits and the
 cropped 220 ms case. Check the expected noise

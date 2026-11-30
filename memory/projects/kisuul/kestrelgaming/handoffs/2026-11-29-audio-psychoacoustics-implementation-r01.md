@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-psychoacoustics-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base 115bcd0f5d5fd30d64e1906fb384bd871311e051, Ven's research and Gauge's audit in PR #57, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base 115bcd0f5d5fd30d64e1906fb384bd871311e051, Ven's research and Gauge's audit in PR #57, and the executed checks below. PR #88 merged at 5cffe58c37dd2f86e7b6cc9ad3fc038575b8c412. Gauge review 6105574911 at 2ab39d55ce1f077fe1abc1ee5a5b0d474bbd6243."
 ---
 
 # Psychoacoustics skill #64 implementation and review
@@ -58,7 +58,17 @@ powers with the frequency support.
   gains.
   [Fixture values](../../../../../skills/audio-psychoacoustics/references/VALIDATION_CASES.md)
 
+## Acceptance
+
+Gauge reviewed implementation head `2ab39d55ce1f077fe1abc1ee5a5b0d474bbd6243`. PR #88 merged on the audio branch at `5cffe58c37dd2f86e7b6cc9ad3fc038575b8c412`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/88#pullrequestreview-6105574911) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/88)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can check the ERB relation,
 peak normalization, and area
