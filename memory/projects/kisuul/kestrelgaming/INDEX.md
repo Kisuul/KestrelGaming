@@ -37,6 +37,7 @@
 | [Psychoacoustics skill #64 research](handoffs/2026-11-26-audio-psychoacoustics-research-r01.md) | Active | Calibrated level, auditory bandwidth and spectral masking |
 | [Psychoacoustics skill #64 implementation and review](handoffs/2026-11-29-audio-psychoacoustics-implementation-r01.md) | Active | Auditory bandwidth, spectral coverage, and filtered SNR |
 | [Sound classification skill #65 research](handoffs/2026-11-26-audio-sound-classification-research-r01.md) | Active | Annotation support, source partitioning, ranking and threshold scores |
+| [Sound classification skill #65 implementation and review](handoffs/2026-11-29-audio-sound-classification-implementation-r01.md) | Active | Source and group audits, label coverage, F1, and tied ranking |
 | [Source separation skill #66 research](handoffs/2026-11-26-audio-source-separation-research-r01.md) | Active | Stem assignment, gain, reconstruction and SI-SDR |
 | [Denoising evaluation skill #67 research](handoffs/2026-11-26-audio-denoising-evaluation-research-r01.md) | Active | Target preservation, noise reduction, listening and scorer evidence |
 | [Onset detection skill #36 research](handoffs/2026-11-21-audio-onset-detection-research-r01.md) | Active | Positive flux, attack timing, spectral motion, peak readiness, and scoring fixtures |
