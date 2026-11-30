@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-formant-analysis-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base dad004be8939f62aad3a5104bfd2eadc6c23a537, Ven's research and Gauge's research review in PR #57, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base dad004be8939f62aad3a5104bfd2eadc6c23a537, Ven's research and Gauge's research review in PR #57, and the executed checks below. PR #85 merged at bf7ad0daad0f81b5b8b3a779d3c99049f83e4b27. Gauge review 6102793263 at cee4df9235870d5d2bafd3ea568914bf91ae030e."
 ---
 
 # Formant analysis skill #61 implementation and review
@@ -66,7 +66,17 @@ coefficients.
   frame gave no qualified candidate.
   [Fixture values](../../../../../skills/audio-formant-analysis/references/VALIDATION_CASES.md)
 
+## Acceptance
+
+Gauge reviewed implementation head `cee4df9235870d5d2bafd3ea568914bf91ae030e`. PR #85 merged on the audio branch at `bf7ad0daad0f81b5b8b3a779d3c99049f83e4b27`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/85#pullrequestreview-6102793263) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/85)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can replace the known model's
 root set with three copies of a valid

@@ -77,12 +77,11 @@ activation is claimed by publishing a protocol.
 
 General skills own transferable mathematics; audio owns measurement models,
 calibration, interfaces and standards. PR #3's Math core is merged into `main`.
-The [existing audio PR #2](https://github.com/Kisuul/KestrelGaming/pull/2) now includes
-that main through a regular merge and implements the following **one-way,
-task-conditional** references. Read the audio entrypoint first, then only the math
-procedure needed for the task; these links do not load every math module or imply
-installed host capability. The nine audio skills and 64 pending candidates are
-unchanged by integration.
+The [audio branch](https://github.com/Kisuul/KestrelGaming/pull/2) has all 73
+planned DSP skills and uses conditional references to the shared math
+procedures. Read the audio entrypoint first. Load a math procedure when
+the task calls for it. The table shows the initial nine routing examples.
+[Numbered audio inventory and review](../memory/projects/kisuul/kestrelgaming/handoffs/2026-11-17-audio-curriculum-status-r01.md)
 
 | Existing audio skill | Consult mathematics when | Remains audio-owned |
 | --- | --- | --- |

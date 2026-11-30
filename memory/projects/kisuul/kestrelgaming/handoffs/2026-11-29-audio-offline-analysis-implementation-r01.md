@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-offline-analysis-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base 4b6f61e3e54179741e3b0217691ce2b9b291195d, Ven's #73 research, Gauge's PR #58 audit, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base 4b6f61e3e54179741e3b0217691ce2b9b291195d, Ven's #73 research, Gauge's PR #58 audit, and the executed checks below. PR #97 merged at def6334a71e97008e5796dd465acf774a479f306. Gauge review 6108681005 at f689b1ed8d1b8d79fccc9f7b7ac6d851e2817a1f."
 ---
 
 # Offline analysis skill #73 implementation and review
@@ -46,7 +46,17 @@ intervals.
   Integer square sums and a high-precision root checked 420
   RMS reductions.
 
+## Acceptance
+
+Gauge reviewed implementation head `f689b1ed8d1b8d79fccc9f7b7ac6d851e2817a1f`. PR #97 merged on the audio branch at `def6334a71e97008e5796dd465acf774a479f306`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/97#pullrequestreview-6108681005) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/97)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can replay the tail before and after output commit, the
 crop policies, the high-origin frame grid, and the two-block

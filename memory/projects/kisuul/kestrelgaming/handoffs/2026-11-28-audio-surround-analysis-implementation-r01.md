@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-28-audio-surround-analysis-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-28
-updated: 2026-11-28
-sources: "Audio base at b608d72b53c65cd649dcd776eefda7a641b20ea4, Ven's research and Gauge's research review in PR #56, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base at b608d72b53c65cd649dcd776eefda7a641b20ea4, Ven's research and Gauge's research review in PR #56, and the executed checks below. PR #82 merged at a3ff9cf4d7a9ba33b676661bc3ba49f083559214. Gauge review 6102372008 at a1780205a63a5bbd52ba2c3b0f1443294c3ae49e."
 ---
 
 # Surround analysis skill #58 implementation and review
@@ -53,7 +53,17 @@ observation on its shared frame interval.
   terms, reversed residuals, and rounded
   sample ceilings.
 
+## Acceptance
+
+Gauge reviewed implementation head `a1780205a63a5bbd52ba2c3b0f1443294c3ae49e`. PR #82 merged on the audio branch at `a3ff9cf4d7a9ba33b676661bc3ba49f083559214`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/82#pullrequestreview-6102372008) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/82)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can compare the two WAVE masks
 with six channels and run the unit

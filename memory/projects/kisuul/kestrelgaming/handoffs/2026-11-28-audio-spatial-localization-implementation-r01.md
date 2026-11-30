@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-28-audio-spatial-localization-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-28
-updated: 2026-11-28
-sources: "Audio base at 5558245c300d624b75f42ba5ae004927e38160b6, Ven's research and Gauge's research review in PR #56, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base at 5558245c300d624b75f42ba5ae004927e38160b6, Ven's research and Gauge's research review in PR #56, and the executed checks below. PR #81 merged at b608d72b53c65cd649dcd776eefda7a641b20ea4. Gauge review 6101982145 at 671aeb5122f99c6f1f4ddc373ed45009eeb2b180."
 ---
 
 # Spatial localization skill #57 implementation and review
@@ -57,7 +57,17 @@ candidates on the supplied grid.
   incomplete pair support, and use of
   local lag as clock delay.
 
+## Acceptance
+
+Gauge reviewed implementation head `671aeb5122f99c6f1f4ddc373ed45009eeb2b180`. PR #81 merged on the audio branch at `b608d72b53c65cd649dcd776eefda7a641b20ea4`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/81#pullrequestreview-6101982145) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/81)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can reverse the calibrated pair
 order and check the raw and corrected

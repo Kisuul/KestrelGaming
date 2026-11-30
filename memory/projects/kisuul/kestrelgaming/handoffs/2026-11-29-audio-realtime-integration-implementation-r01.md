@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-realtime-integration-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base 537a163f5158bc5abee2d8d10eabb1147a1ce309, Ven's #72 research, Gauge's PR #58 audit, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base 537a163f5158bc5abee2d8d10eabb1147a1ce309, Ven's #72 research, Gauge's PR #58 audit, and the executed checks below. PR #96 merged at 4b6f61e3e54179741e3b0217691ce2b9b291195d. Gauge review 6108338026 at 14aebbe96dd31efc500b6c36d50252306f90c0ac."
 ---
 
 # Real-time integration skill #72 implementation and review
@@ -43,7 +43,17 @@ after the last delivered interval.
   timings. A slot table and frame-set complement checked 480
   handoff schedules, including 399 with terminal gaps.
 
+## Acceptance
+
+Gauge reviewed implementation head `14aebbe96dd31efc500b6c36d50252306f90c0ac`. PR #96 merged on the audio branch at `4b6f61e3e54179741e3b0217691ce2b9b291195d`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/96#pullrequestreview-6108338026) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/96)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can replay the late-start callback, the held-slot drop,
 the terminal gap, and the fresh epoch at the same local

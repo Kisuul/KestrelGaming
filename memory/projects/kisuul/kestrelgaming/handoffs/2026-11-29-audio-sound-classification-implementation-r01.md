@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-sound-classification-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base 5cffe58c37dd2f86e7b6cc9ad3fc038575b8c412, Ven's research and Gauge's audit in PR #57, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base 5cffe58c37dd2f86e7b6cc9ad3fc038575b8c412, Ven's research and Gauge's audit in PR #57, and the executed checks below. PR #89 merged at 08b48c85466ced51355fa2ec8f0e7c367676507c. Gauge review 6105654336 at 7c8c69e3018898d596027dfdb39398165c1c64c2."
 ---
 
 # Sound classification skill #65 implementation and review
@@ -57,7 +57,17 @@ steps.
   missing memberships agreed.
   [Fixture values](../../../../../skills/audio-sound-classification/references/VALIDATION_CASES.md)
 
+## Acceptance
+
+Gauge reviewed implementation head `7c8c69e3018898d596027dfdb39398165c1c64c2`. PR #89 merged on the audio branch at `08b48c85466ced51355fa2ec8f0e7c367676507c`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/89#pullrequestreview-6105654336) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/89)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can replay the threshold
 equalities, tied ranks, and a clip

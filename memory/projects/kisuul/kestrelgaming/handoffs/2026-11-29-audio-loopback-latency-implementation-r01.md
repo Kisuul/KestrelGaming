@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-loopback-latency-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base at a3ff9cf4d7a9ba33b676661bc3ba49f083559214, Ven's research and Gauge's research review in PR #56, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base at a3ff9cf4d7a9ba33b676661bc3ba49f083559214, Ven's research and Gauge's research review in PR #56, and the executed checks below. PR #83 merged at 9f095b57c88c02d132466d477e5c0c2b81b03b79. Gauge review 6102488867 at 35891ec79d7bba29e76fe3c910ba547a4dec10e6."
 ---
 
 # Loopback latency skill #59 implementation and review
@@ -62,7 +62,17 @@ relative slope and residuals.
   dropped equal peaks, and counter
   epochs pooled across a reset.
 
+## Acceptance
+
+Gauge reviewed implementation head `35891ec79d7bba29e76fe3c910ba547a4dec10e6`. PR #83 merged on the audio branch at `9f095b57c88c02d132466d477e5c0c2b81b03b79`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/83#pullrequestreview-6102488867) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/83)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can compare both return lags
 before and after the guarded crop.

@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-perceptual-quality-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base d642186bf88ec02bf24467c65ab07222219784b1, Ven's research and Gauge's audit in PR #57, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base d642186bf88ec02bf24467c65ab07222219784b1, Ven's research and Gauge's audit in PR #57, and the executed checks below. PR #87 merged at 115bcd0f5d5fd30d64e1906fb384bd871311e051. Gauge review 6105476478 at 47b3a0e02ac5b884603a76cce400f49dda9ab00a."
 ---
 
 # Perceptual quality skill #63 implementation and review
@@ -56,7 +56,17 @@ rating coverage.
   and equal-clip means 3.5 and 2.5.
   [Fixture values](../../../../../skills/audio-perceptual-quality/references/VALIDATION_CASES.md)
 
+## Acceptance
+
+Gauge reviewed implementation head `47b3a0e02ac5b884603a76cce400f49dda9ab00a`. PR #87 merged on the audio branch at `115bcd0f5d5fd30d64e1906fb384bd871311e051`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/87#pullrequestreview-6105476478) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/87)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can replay the two error patterns,
 both signed offsets, and the missing

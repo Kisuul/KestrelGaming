@@ -3,12 +3,12 @@ schema: 1
 id: 2026-11-29-audio-visualization-integrity-implementation-r01
 kind: handoff
 scope: project:kisuul/kestrelgaming
-status: active
+status: archived
 evidence: observed
 author: Kestrel
 created: 2026-11-29
-updated: 2026-11-29
-sources: "Audio base 2305cfa4a82d7814158a0f22c07a791117989268, Ven's #70 research, Gauge's PR #58 audit, and the executed checks below."
+updated: 2026-11-30
+sources: "Audio base 2305cfa4a82d7814158a0f22c07a791117989268, Ven's #70 research, Gauge's PR #58 audit, and the executed checks below. PR #94 merged at d06a4e9dd7ac50105ebc54247fd3670aed9150f7. Gauge review 6106530904 at cd24d91792b38acb3a0bcf1d4d1a70f6ce5833a5."
 ---
 
 # Visualization integrity skill #70 implementation and review
@@ -43,7 +43,17 @@ integrates PSD-cell overlaps in hertz before conversion to dB.
   6,993 cursor lookups. A rational subcell sum checked 360
   density projections, including partial and empty coverage.
 
+## Acceptance
+
+Gauge reviewed implementation head `cd24d91792b38acb3a0bcf1d4d1a70f6ce5833a5`. PR #94 merged on the audio branch at `d06a4e9dd7ac50105ebc54247fd3670aed9150f7`.
+
+[Gauge review](https://github.com/Kisuul/KestrelGaming/pull/94#pullrequestreview-6106530904) · [Merged PR](https://github.com/Kisuul/KestrelGaming/pull/94)
+
 ## Next action
+
+Continue with the [whole-pack review](2026-11-17-audio-curriculum-status-r01.md#whole-pack-review).
+
+## Review probes
 
 Gauge can replay the width-three cursor boundary, the
 large-origin sample at a gap, the within-column path break,
