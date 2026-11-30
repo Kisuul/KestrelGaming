@@ -41,6 +41,7 @@
 | [Source separation skill #66 research](handoffs/2026-11-26-audio-source-separation-research-r01.md) | Active | Stem assignment, gain, reconstruction and SI-SDR |
 | [Source separation skill #66 implementation and review](handoffs/2026-11-29-audio-source-separation-implementation-r01.md) | Active | Aligned support, whole-unit source identity, SI-SDR, and raw reconstruction |
 | [Denoising evaluation skill #67 research](handoffs/2026-11-26-audio-denoising-evaluation-research-r01.md) | Active | Target preservation, noise reduction, listening and scorer evidence |
+| [Denoising evaluation skill #67 implementation and review](handoffs/2026-11-29-audio-denoising-evaluation-implementation-r01.md) | Active | Paired support, component gains, residual distortion, and quiet-target evidence |
 | [Onset detection skill #36 research](handoffs/2026-11-21-audio-onset-detection-research-r01.md) | Active | Positive flux, attack timing, spectral motion, peak readiness, and scoring fixtures |
 | [Onset detection skill #36 implementation](handoffs/2026-11-26-audio-onset-detection-implementation-r01.md) | Archived | Accepted in PR #59. Positive novelty, exact peak readiness, callback replay, and event matching |
 | [Stereo correlation skill #31 implementation and review](handoffs/2026-11-21-audio-stereo-correlation-implementation-r01.md) | Archived | Accepted in PR #41. Exact window moments, binary64 rounding, and measured mono retention |
