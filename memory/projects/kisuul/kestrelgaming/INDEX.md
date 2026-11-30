@@ -39,6 +39,7 @@
 | [Sound classification skill #65 research](handoffs/2026-11-26-audio-sound-classification-research-r01.md) | Active | Annotation support, source partitioning, ranking and threshold scores |
 | [Sound classification skill #65 implementation and review](handoffs/2026-11-29-audio-sound-classification-implementation-r01.md) | Active | Source and group audits, label coverage, F1, and tied ranking |
 | [Source separation skill #66 research](handoffs/2026-11-26-audio-source-separation-research-r01.md) | Active | Stem assignment, gain, reconstruction and SI-SDR |
+| [Source separation skill #66 implementation and review](handoffs/2026-11-29-audio-source-separation-implementation-r01.md) | Active | Aligned support, whole-unit source identity, SI-SDR, and raw reconstruction |
 | [Denoising evaluation skill #67 research](handoffs/2026-11-26-audio-denoising-evaluation-research-r01.md) | Active | Target preservation, noise reduction, listening and scorer evidence |
 | [Onset detection skill #36 research](handoffs/2026-11-21-audio-onset-detection-research-r01.md) | Active | Positive flux, attack timing, spectral motion, peak readiness, and scoring fixtures |
 | [Onset detection skill #36 implementation](handoffs/2026-11-26-audio-onset-detection-implementation-r01.md) | Archived | Accepted in PR #59. Positive novelty, exact peak readiness, callback replay, and event matching |
