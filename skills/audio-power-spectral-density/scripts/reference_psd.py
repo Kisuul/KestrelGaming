@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import cmath
 import math
+from sys import float_info
 from typing import Optional
 
 MAX_REFERENCE_NFFT = 1024
@@ -30,17 +31,27 @@ def periodogram(
         raise ValueError("sample rate must be positive and finite")
     if any(not math.isfinite(v) for v in samples) or any(not math.isfinite(w) for w in window):
         raise ValueError("samples and window must be finite")
-    energy = math.fsum(w * w for w in window)
+    window_squares = [weight * weight for weight in window]
+    energy = math.fsum(window_squares)
     if energy <= 0 or not math.isfinite(energy):
         raise ValueError("window energy must be positive and finite")
     norm = sample_rate_hz * energy
     if not math.isfinite(norm) or norm <= 0:
         raise ValueError("PSD normalization must be positive and finite")
+    if any(weight != 0 and square < float_info.min
+           for weight, square in zip(window, window_squares)):
+        raise ValueError("PSD window square is below the normal binary64 range")
+    if norm < float_info.min:
+        raise ValueError("PSD normalization is below the normal binary64 range")
 
     mean = math.fsum(samples) / m if detrend_mean else 0.0
-    weighted = [(value - mean) * weight for value, weight in zip(samples, window)]
+    centered = [value - mean for value in samples]
+    weighted = [sample * weight for sample, weight in zip(centered, window)]
     if any(not math.isfinite(v) for v in weighted):
         raise ValueError("detrending/windowing produced a non-finite value")
+    if any(sample != 0 and weight != 0 and abs(product) < float_info.min
+           for sample, weight, product in zip(centered, window, weighted)):
+        raise ValueError("PSD windowed sample is below the normal binary64 range")
     scale = math.sqrt(norm)
     spectrum = []
     frequencies = []

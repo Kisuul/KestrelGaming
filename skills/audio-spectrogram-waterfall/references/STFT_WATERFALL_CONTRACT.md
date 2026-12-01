@@ -57,7 +57,15 @@ With unnormalized DFT X_q[k] of windowed samples:
 
 The dependency-free [reference STFT](../scripts/reference_stft.py) computes complete left-aligned frames with no centering/padding and supports only PSD or peak-amplitude bin modes. It is intentionally O(frames*M*Nfft), limited to small inputs, and rejects invalid input. [Tests](../../../tests/test_audio_stft_reference.py) exercise mathematical expectations and chunking invariance.
 
-In PSD mode, `fs*sum(w²)` must be finite and strictly positive after floating evaluation. Reject overflowing or underflowed normalization before division, as in the [PSD range contract](../../audio-power-spectral-density/references/PSD_CALIBRATION.md); a numerical range failure is not a valid silent frame. This denominator check does not make the reference a general wide-dynamic-range implementation. Seconds and other floating convenience coordinates must also be representable in the selected backend.
+In PSD mode, batch and chunked processing use the same binary64
+range checks. Require a finite normalization `fs*sum(w²)` of at
+least `2^-1022`. Apply the same lower bound to each nonzero
+window coefficient squared and to the magnitude of each
+windowed sample with two nonzero factors. Report a range error
+for products outside these bounds, including rounded zeros from
+nonzero factors. Seconds and other floating convenience
+coordinates must also be representable in the selected backend.
+[PSD range contract](../../audio-power-spectral-density/references/PSD_CALIBRATION.md#edge-cases-and-limitations)
 
 In PSD mode, divide the DFT magnitude by the square root of
 the normalization before squaring. This keeps the periodogram

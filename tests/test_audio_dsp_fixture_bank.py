@@ -15,7 +15,7 @@ sys.path.insert(0, str(ROOT / "skills/audio-true-peak/scripts"))
 
 from fixture_bank import make_fixture, partition_contiguous, KINDS, CHANNEL_MODES
 from reference_dft import one_sided_amplitude, periodic_hann
-from reference_psd import periodogram
+from reference_psd import periodogram, welch_mean
 from reference_levels import sample_levels
 from reference_stft import stft_frames, stft_chunked
 from reference_peak import RollingPeakMeter
@@ -69,6 +69,48 @@ class AudioFixtureBankTests(unittest.TestCase):
         frequencies, power = periodogram(signal, [1.] * n, fs)
         self.assertEqual(frequencies[1] - frequencies[0], fs/n)
         self.assertAlmostEqual(math.fsum(power)*fs/n, 1/n, places=13)
+
+    def test_psd_rejects_windowing_and_normalization_below_normal_range(self):
+        cases = (
+            # Gauge's cases give a low DC estimate and a false zero.
+            (4, 1.0, 3 * 2.0**-539, 48_000, "PSD window square"),
+            (16, 2.0**-539, 2.0**-537, 1, "PSD window square"),
+            # With normal window squares, exercise both windowed-sample errors.
+            (16, 2.0**-565, 2.0**-511, 1, "PSD windowed sample"),
+            (16, -2.0**-539, 2.0**-511, 1, "PSD windowed sample"),
+            # Squared weights and weighted samples are normal. fs*S2 is not.
+            (4, 2.0**-510, 2.0**-511, 3 * 2.0**-55, "PSD normalization"),
+        )
+        for n, sample, gain, fs, error in cases:
+            samples, window = [sample] * n, [gain] * n
+            calls = (
+                (periodogram, (samples, window, fs)),
+                (welch_mean, (samples, window, fs, n)),
+                (stft_frames, (samples, window, fs, n)),
+                (stft_chunked, ([samples[:1], samples[1:]], window, fs, n)),
+            )
+            for estimator, args in calls:
+                with self.subTest(estimator=estimator.__name__, sample=sample,
+                                  window_gain=gain, fs=fs):
+                    with self.assertRaisesRegex(ValueError, error):
+                        estimator(*args)
+
+    def test_psd_accepts_normal_window_terms_and_subnormal_final_power(self):
+        n, fs = 16, 1
+        for sample, gain, dc in (
+            (2.0**-511, 2.0**-511, 2.0**-1018),
+            (2.0**-539, 1.0, 2.0**-1074),
+        ):
+            with self.subTest(sample=sample, window_gain=gain):
+                samples, window = [sample] * n, [gain] * n
+                _, power = periodogram(samples, window, fs)
+                _, mean, _ = welch_mean(samples * 2, window, fs, hop=n)
+                whole = stft_frames(samples, window, fs, hop=n)
+                chunked = stft_chunked([samples[:1], samples[1:]], window, fs, hop=n)
+                self.assertEqual(power[0], dc)
+                self.assertEqual(mean[0], dc)
+                self.assertEqual(whole["frames"][0]["values"][0], dc)
+                self.assertEqual(whole, chunked)
 
     def test_coherent_tone_and_offbin_leakage(self):
         n, amp, k = 64, 0.7, 7
