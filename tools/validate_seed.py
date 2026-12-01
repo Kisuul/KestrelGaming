@@ -54,7 +54,7 @@ def prose(text: str) -> str:
     return re.sub(r"(`+).*?\1", "", "\n".join(output))
 
 
-def frontmatter(text: str) -> tuple[dict[str, str], str]:
+def frontmatter(text: str, *, single_quoted_description: bool = False) -> tuple[dict[str, str], str]:
     """Parse the documented flat scalar subset, never arbitrary YAML objects."""
     lines = text.splitlines()
     if not lines or lines[0] != "---":
@@ -78,6 +78,10 @@ def frontmatter(text: str) -> tuple[dict[str, str], str]:
                 value = json.loads(value)
             except ValueError:
                 raise ValueError(f"Invalid quoted scalar: {key}") from None
+        elif single_quoted_description and key == "description" and value.startswith("'"):
+            if not re.fullmatch(r"'(?:[^']|'')*'", value):
+                raise ValueError(f"Invalid single-quoted scalar: {key}")
+            value = value[1:-1].replace("''", "'")
         elif not value or value[0] in "[{'&*!|>" or ": " in value or " #" in value:
             raise ValueError(f"Expected plain or double-quoted scalar: {key}")
         if not isinstance(value, str) or not value.strip():
@@ -232,9 +236,9 @@ def validate(root: Path) -> list[str]:
                 errors.append(f"Scope index not registered in {catalog}: {path.relative_to(root)}")
         if path.is_relative_to(root / "skills") and path.name == "SKILL.md":
             try:
-                data, body = frontmatter(texts[path])
-                required_fields = {"name", "description"}
                 is_vendored_pixijs = path.parent.name == "pixijs" or path.parent.name.startswith("pixijs-")
+                data, body = frontmatter(texts[path], single_quoted_description=is_vendored_pixijs)
+                required_fields = {"name", "description"}
                 allowed_fields = required_fields | ({"license"} if is_vendored_pixijs else set())
                 if not required_fields.issubset(data) or not set(data).issubset(allowed_fields):
                     raise ValueError("Skill needs name and description only (PixiJS vendor may include MIT license)")
