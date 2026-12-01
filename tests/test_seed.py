@@ -190,6 +190,21 @@ class SeedValidatorTests(unittest.TestCase):
     def test_pixijs_vendor_license_metadata_is_accepted(self):
         self.assertEqual(validate(self.root), [])
 
+    def test_pixijs_vendor_allows_escaped_quotes_in_description(self):
+        self.replace("skills/pixijs-3d/SKILL.md",
+                     "description: 'Use", "description: 'PixiJS''s 3D support. Use")
+        self.assertEqual(validate(self.root), [])
+
+    def test_pixijs_vendor_rejects_malformed_single_quoted_description(self):
+        self.replace("skills/pixijs-3d/SKILL.md",
+                     "description: 'Use", "description: 'PixiJS's 3D support. Use")
+        self.assert_error("Invalid single-quoted scalar: description")
+
+    def test_first_party_skill_rejects_single_quoted_description(self):
+        self.write("skills/kestrel-recall/SKILL.md",
+                   "---\nname: kestrel-recall\ndescription: 'Recall memory'\n---\nFind a record.\n")
+        self.assert_error("Expected plain or double-quoted scalar: description")
+
     def test_first_party_skills_cannot_add_vendor_license(self):
         self.replace("skills/kestrel-recall/SKILL.md",
                      "name: kestrel-recall", "name: kestrel-recall\nlicense: MIT")
