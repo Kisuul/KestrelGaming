@@ -38,7 +38,37 @@ For a seeded nonstationary record, compare integration to the actual average of 
 
 Reject M < 2, Nfft < M, nonpositive/nonfinite fs, zero-power or nonfinite window, nonfinite samples, nonpositive hops, and signals shorter than a full Welch segment. A sample-buffer overrun must create a discontinuity; never average across a gap as though samples had been contiguous.
 
-The bounded reference also requires the floating normalization `fs*S2` to be finite and strictly positive. Finite positive factors can multiply to infinity or underflow to zero; reject these range failures rather than reporting zero PSD as silence. For example, `x=[1]*4`, `w=[1e153]*4`, `fs=48000` has mathematical DC density `4/48000`, but its binary64 normalization overflows. This reference rejects it; a wider-range implementation needs separately verified scaling.
+In the bounded binary64 periodogram and Welch references, require
+finite normalization `fs*S2` of at least `2^-1022`, the smallest
+positive normal value. Use that same lower bound for the square
+of each nonzero window coefficient and for the magnitude of each
+windowed sample formed from two nonzero factors. Use the detrended
+sample when detrending is enabled. Reject products below the
+bound, including products that round to zero. A zero operand
+can give a valid zero product. A final PSD value can be subnormal.
+
+For four unit samples at 48 kHz with a rectangular window, the
+DC density is `4/48000`. Window weights of `3*2^-539` give
+squares that round up in the subnormal range. Window weights
+of `1e153` give a normalization that overflows. Both gains
+cause range errors in this fixture. Use a common window gain
+that keeps the intermediate values in range. Verify the result
+against the expected calibrated density.
+
+After checking the normalization, divide the DFT magnitude by
+the square root of the normalization before squaring. Apply
+the one-sided bin weight to the resulting power. For four
+samples of `1e-150` at 48 kHz, the rectangular-window DC result
+is about `8.333333333333333e-305` in sample²/Hz at window gains 1
+and `1e-20`. Squaring the raw DFT magnitude first can erase
+that result. Apply range checks to the final power and record
+the limits of the window multiplication and transform.
+
+For mean Welch averaging, sum each bin in units of its largest
+observed segment power. If a larger power arrives, rescale the
+running sum to the new unit. Divide the scaled sum by the segment
+count before restoring the power units. This avoids overflow when
+the segment powers and their mean are finite but their sum is too large.
 
 The reference implementation intentionally supports only small transforms and **mean** Welch averaging, no padding of incomplete tail frames, and optional per-segment constant detrending. It intentionally does not claim median-bias correction, confidence intervals, physical calibration, or standardized instrument precision.
 

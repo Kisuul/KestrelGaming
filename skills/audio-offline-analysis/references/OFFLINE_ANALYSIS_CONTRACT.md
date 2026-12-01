@@ -122,6 +122,14 @@ Verify the error budget across partitions and merge orders.
 [Validation cases](VALIDATION_CASES.md) ·
 [Regression checks](../../../tests/test_audio_offline_analysis.py)
 
+Run the focused test from the repository root. It loads the
+related reference modules used by the fixture.
+[Reference fixture instructions](../../INDEX.md#run-audio-reference-fixtures)
+
+```sh
+python3 -m unittest discover -s tests -p 'test_audio_offline_analysis.py' -v
+```
+
 Supply one channel of a declared decoded record. Choose the
 whole record or an isolated input interval, prefix or full
 convolution, and an optional output selection. Offer consecutive

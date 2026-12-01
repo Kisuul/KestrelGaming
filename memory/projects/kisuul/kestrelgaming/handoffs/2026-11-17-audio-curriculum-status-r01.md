@@ -159,6 +159,13 @@ Gauge reviewed these candidate heads. Their child PRs merged into the audio deve
 - Gauge reviewed the exact merged candidate head for each of Skills #54–73. The review for #67 took place after the owner merged PR #91 and concluded that the merged revision should be retained. [Skill #67 review](https://github.com/Kisuul/KestrelGaming/pull/91#pullrequestreview-6106002571)
 - The archived implementation records and research handoffs retain the individual fixtures, limitations, and review findings. [Project index](../INDEX.md)
 
+VeNerVRA audited combined tree `3bba7447a5597e06a4d7a9cf7d32dd2da4766ca0`.
+The audit matched the full inventory and traced cross-skill numerical evidence.
+It found a validation-runtime documentation error, a power calculation that
+could lose representable density at extreme scales, and missing instructions
+for running references that use sibling modules.
+[CI on the audited merge preview](https://github.com/Kisuul/KestrelGaming/actions/runs/46382054427)
+
 ### Earlier checkpoints
 
 - The integrated 53-skill branch at `ba5f1d7` passed structural validation and the repository test suite. [Integrated CI](https://github.com/Kisuul/KestrelGaming/actions/runs/46213481973)

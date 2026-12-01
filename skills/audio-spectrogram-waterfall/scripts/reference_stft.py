@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import cmath
 import math
+from sys import float_info
 from typing import Optional
 
 MAX_REFERENCE_NFFT = 512
@@ -30,32 +31,50 @@ def _settings(window, fs, hop, nfft, scaling, origin):
     if any(not math.isfinite(w) for w in window):
         raise ValueError("window must be finite")
     total = math.fsum(window)
-    square = math.fsum(w*w for w in window)
+    window_squares = [weight * weight for weight in window]
+    square = math.fsum(window_squares)
     if not math.isfinite(square) or square <= 0:
         raise ValueError("window energy must be positive and finite")
     if scaling == "amplitude" and (not math.isfinite(total) or total <= 0):
         raise ValueError("amplitude calibration requires positive finite coherent sum")
-    if scaling == "psd" and (not math.isfinite(fs * square) or fs * square <= 0):
-        raise ValueError("PSD normalization must be positive and finite")
+    if scaling == "psd":
+        norm = fs * square
+        if not math.isfinite(norm) or norm <= 0:
+            raise ValueError("PSD normalization must be positive and finite")
+        if any(weight != 0 and term < float_info.min
+               for weight, term in zip(window, window_squares)):
+            raise ValueError("PSD window square is below the normal binary64 range")
+        if norm < float_info.min:
+            raise ValueError("PSD normalization is below the normal binary64 range")
     return m, total, square
 
 
 def _frame(segment, window, fs, nfft, scaling, origin_sample, total, square):
     m = len(window)
-    weights = [v*w for v, w in zip(segment, window)]
-    if any(not math.isfinite(v) for v in weights):
+    weighted = [sample * weight for sample, weight in zip(segment, window)]
+    if any(not math.isfinite(v) for v in weighted):
         raise ValueError("windowing resulted in nonfinite samples")
+    if scaling == "psd" and any(
+        sample != 0 and weight != 0 and abs(product) < float_info.min
+        for sample, weight, product in zip(segment, window, weighted)
+    ):
+        raise ValueError("PSD windowed sample is below the normal binary64 range")
+    scale = total if scaling == "amplitude" else math.sqrt(fs * square)
     values = []
     for k in range(nfft//2 + 1):
         z = sum(
-            (weights[j] * cmath.exp(-2j*math.pi*k*j/nfft)
+            (weighted[j] * cmath.exp(-2j*math.pi*k*j/nfft)
              for j in range(m)), 0j
         )
         factor = 1 if k == 0 or (nfft % 2 == 0 and k == nfft//2) else 2
         if scaling == "amplitude":
-            values.append(factor*abs(z)/total)
+            values.append(factor * abs(z) / scale)
         else:
-            values.append(factor*abs(z)**2/(fs*square))
+            scaled_magnitude = abs(z) / scale
+            power = factor * scaled_magnitude * scaled_magnitude
+            if not math.isfinite(power):
+                raise OverflowError("PSD result is outside the finite binary64 range")
+            values.append(power)
     center = origin_sample + (m - 1) / 2
     return {
         "start_sample": origin_sample,

@@ -154,6 +154,24 @@ class STFTReferenceTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, "PSD normalization"):
                     stft_chunked([[1.] * 4], window, fs, 1)
 
+    def test_psd_preserves_representable_power_under_window_scaling(self):
+        fs = 48_000
+        controls = (
+            ([1e-150] * 4, 0, 8.333333333333333e-305),
+            ([1e-150, 0, -1e-150, 0], 1, 4.166666666666666e-305),
+            ([1e156] * 4, 0, 8.333333333333333e307),
+        )
+        for samples, bin_index, expected in controls:
+            for gain in (1.0, 1e-20):
+                with self.subTest(samples=samples, window_gain=gain):
+                    window = [gain] * 4
+                    whole = stft_frames(samples, window, fs, hop=4)
+                    chunked = stft_chunked([samples[:1], samples[1:]], window, fs, hop=4)
+                    self.assertEqual(whole, chunked)
+                    actual = whole["frames"][0]["values"][bin_index]
+                    self.assertTrue(math.isclose(actual, expected, rel_tol=3e-15),
+                                    (actual, expected))
+
 
 if __name__ == "__main__":
     unittest.main()
