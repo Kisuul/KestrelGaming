@@ -5,6 +5,10 @@ description: Detect boundaries between regimes in sample-clocked audio features.
 
 # Audio event segmentation
 
+Use [onset detection](../audio-onset-detection/SKILL.md) for individual
+attacks. Use [temporal fusion](../audio-temporal-fusion/SKILL.md) when
+several detectors or taps report estimates of the same event.
+
 1. **Define the boundary.** Choose what changes and at what
    scale. Use a feature that measures that change. Declare the
    tap, units, normalization, source clock, and frame profile.

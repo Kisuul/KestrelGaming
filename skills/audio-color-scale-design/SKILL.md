@@ -5,6 +5,10 @@ description: Design traceable color scales for audio levels, signed differences,
 
 # Audio color scale design
 
+If gaps, extrema, or measured band power change during zoom, check
+[visualization integrity](../audio-visualization-integrity/SKILL.md)
+before adjusting the palette.
+
 1. **Identify the quantity.** Record the
    statistic, unit, reference, and source
    support. Preserve the analysis value

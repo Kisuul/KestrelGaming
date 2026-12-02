@@ -5,6 +5,12 @@ description: Integrate audio callbacks with bounded analysis workers. Use for ca
 
 # Audio real-time integration
 
+Use [stream buffering](../audio-stream-buffering/SKILL.md) to trace
+queue ownership and occupancy. Use [dropout detection](../audio-dropout-detection/SKILL.md)
+when source coverage or playout fill is uncertain. Use
+[visualization integrity](../audio-visualization-integrity/SKILL.md)
+when a display must preserve missing analysis intervals.
+
 1. **Establish the deadline.** Record the
    frame count, stream rate, host timing
    contract, and clocks. Check finish time

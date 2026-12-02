@@ -5,6 +5,10 @@ description: Evaluate audio denoising and speech enhancement. Use for paired inp
 
 # Denoising evaluation
 
+Use [voice activity](../audio-voice-activity/SKILL.md) when target-speech
+intervals need review. Use [perceptual quality](../audio-perceptual-quality/SKILL.md)
+when the result makes a claim about perceived quality.
+
 1. **Define the test.** Identify the
    wanted signal and the interference.
    Use the unprocessed input as the

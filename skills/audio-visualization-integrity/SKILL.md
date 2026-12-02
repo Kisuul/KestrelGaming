@@ -5,6 +5,11 @@ description: Preserve audio measurement meaning in waveform, spectrum, and spect
 
 # Audio visualization integrity
 
+Use [dropout detection](../audio-dropout-detection/SKILL.md) when
+source coverage or playout fill is uncertain. Use
+[color scale design](../audio-color-scale-design/SKILL.md) when the
+palette makes gaps, floors, or other data states hard to distinguish.
+
 1. **Identify the measurement.** Keep
    the source tap, clock, channels,
    units, statistic, and validity with

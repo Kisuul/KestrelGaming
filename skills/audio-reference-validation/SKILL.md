@@ -5,6 +5,10 @@ description: Validate audio measurement results against independent references. 
 
 # Audio reference validation
 
+Use [DSP test fixtures](../audio-dsp-test-fixtures/SKILL.md) for
+repeatable sample inputs. Use [numerical stability](../audio-numerical-stability/SKILL.md)
+if the first error depends on magnitude or precision.
+
 1. **Define the claim.** Record the
    quantity, units, tap, signal support,
    and analysis profile. State the

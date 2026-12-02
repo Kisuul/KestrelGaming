@@ -5,6 +5,11 @@ description: Calibrate a microphone and recording tap to sound pressure. Use to 
 
 # Audio microphone calibration
 
+After you verify the pressure conversion, use
+[SPL metering](../audio-spl-metering/SKILL.md) for weighted levels.
+Use [measurement uncertainty](../audio-measurement-uncertainty/SKILL.md)
+to carry calibration and gain terms into a reported result.
+
 1. **Identify the path and reference.** Record the microphone,
    channel, tap, gain, sample grid, processing, and input units.
    Use the calibrator certificate and the conditions for the

@@ -5,6 +5,10 @@ description: Measure two-tone audio intermodulation distortion. Use for IMD2 and
 
 # Audio intermodulation
 
+Use [test signals](../audio-test-signals/SKILL.md) for a coherent
+two-tone stimulus with declared headroom. Use
+[THD and THD+N](../audio-thd-thdn/SKILL.md) for a single-tone distortion test.
+
 1. **Set the stimulus and capture.** Choose two coherent
    tones. Record frequencies, peak levels, phases, tap,
    channel, rate, and band. Check headroom and measure

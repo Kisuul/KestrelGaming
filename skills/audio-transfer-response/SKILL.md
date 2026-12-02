@@ -5,6 +5,11 @@ description: Measure complex audio transfer from a reference tap to a response t
 
 # Audio transfer response
 
+Use [phase and coherence](../audio-phase-coherence/SKILL.md) to
+examine frequency-dependent agreement. Use
+[group delay](../audio-group-delay/SKILL.md) to estimate timing from
+the slope of a qualified phase response.
+
 1. **Identify the path.** Record both taps, units,
    gains, clock, original intervals, and any applied
    advance. Pair complete windows on the common clock.

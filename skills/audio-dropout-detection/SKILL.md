@@ -5,6 +5,11 @@ description: Diagnose missing audio frames, underrun fill, packet loss concealme
 
 # Audio dropout detection
 
+Use [real-time integration](../audio-realtime-integration/SKILL.md)
+to check whether a callback missed its deadline or an analysis worker
+lost coverage. Use [visualization integrity](../audio-visualization-integrity/SKILL.md)
+to preserve gaps in a display.
+
 1. **Identify the timing evidence.** Record the tap, source and
    presentation clocks, epoch, channel IDs, rate, and observed span.
    Use trusted source positions to locate missing frames. Check the

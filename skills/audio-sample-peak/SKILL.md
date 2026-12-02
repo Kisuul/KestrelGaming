@@ -11,6 +11,10 @@ Load this skill for PCM sample-peak metering, per-channel peak locations, peak h
 
 Consult [sample-peak contract and fixtures](references/SAMPLE_PEAK_CONTRACT.md) before implementing a meter.
 
+Use [true peak](../audio-true-peak/SKILL.md) for reconstructed overshoot
+between samples. Use [clipping detection](../audio-clipping-detection/SKILL.md)
+to locate plateaus at the rails or runs above a declared reference.
+
 Consult [math-numerical-analysis](../math-numerical-analysis/SKILL.md) when handling extreme/nonfinite values or avoiding overflow/underflow in logarithmic ratios, and [math-verification](../math-verification/SKILL.md) when checking independent peak expectations, exact timestamps and state transitions. Load only the relevant procedure. The amplitude reference, tie/threshold rules, block/program/rolling scopes and sample-clock lifecycle remain defined here.
 
 ## Procedure

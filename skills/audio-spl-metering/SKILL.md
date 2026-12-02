@@ -5,6 +5,11 @@ description: Measure airborne sound pressure levels from calibrated pressure. Us
 
 # Audio SPL metering
 
+Use [microphone calibration](../audio-microphone-calibration/SKILL.md)
+when the tap-to-pascal conversion needs evidence. Use
+[measurement uncertainty](../audio-measurement-uncertainty/SKILL.md)
+when the result needs a calibration and repeatability budget.
+
 1. **Establish calibrated pressure.** Identify the microphone,
    gain, tap, channel, clock, and calibration record. Convert
    samples to pascals. Use the airborne reference of 20 µPa.

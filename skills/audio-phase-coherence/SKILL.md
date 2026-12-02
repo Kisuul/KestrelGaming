@@ -5,6 +5,10 @@ description: Measure frequency-dependent phase and magnitude-squared coherence f
 
 # Phase and coherence
 
+Use [cross-correlation](../audio-cross-correlation/SKILL.md) to estimate
+a signed sample lag. Use [transfer response](../audio-transfer-response/SKILL.md)
+to estimate H1 or H2 from paired observations with qualified excitation.
+
 1. **Identify the pair.** Name the reference and measurement channels.
    Record their tap, clock, units, and exact sample support. Record any
    known alignment offset and both original intervals.

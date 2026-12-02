@@ -5,6 +5,11 @@ description: Estimate signed sample delay between PCM observations using linear 
 
 # Audio cross-correlation
 
+Use [phase and coherence](../audio-phase-coherence/SKILL.md) when you
+need to check agreement by frequency. Use
+[loopback latency](../audio-loopback-latency/SKILL.md) to qualify probe
+returns between named taps.
+
 1. **Identify the reference and measurement.** Record ordered channel
    IDs, taps, units, clock, epoch, rate, and sample intervals. Set the
    plausible delay range on that clock. Supply guard samples.

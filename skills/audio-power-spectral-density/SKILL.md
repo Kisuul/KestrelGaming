@@ -9,6 +9,11 @@ description: Design, verify, or audit audio power spectral density estimates, pe
 
 Use for broadband noise measurements, periodograms, spectral power estimates, PSD smoothing or averaging, and Welch estimators. Do not load for an ordinary peak-amplitude spectrum or for standardized programme loudness. Load [audio-window-functions](../audio-window-functions/SKILL.md) for window ENBW and leakage; load [audio-fft-spectrum](../audio-fft-spectrum/SKILL.md) when comparing amplitude and power conventions. Consult [PSD calibration](references/PSD_CALIBRATION.md) for formulas and analytic tests.
 
+Use [fractional-octave RTA](../audio-fractional-octave-rta/SKILL.md) when
+the task specifies octave-band edges and power coverage. Use
+[spectral descriptors](../audio-spectral-descriptors/SKILL.md) for
+spectral shape and flux from calibrated density frames.
+
 **Consult mathematics when needed:** use [probability/statistics](../math-probability-statistics/SKILL.md) only when assessing estimator uncertainty, independence or confidence claims; use [numerical analysis](../math-numerical-analysis/SKILL.md) for finite-arithmetic questions and [mathematical verification](../math-verification/SKILL.md) for oracle/comparison policy. Deterministic PSD scaling alone does not require statistical inference. Density normalization, one-sided factors, detrending and signal calibration remain audio-owned.
 
 ## Procedure
