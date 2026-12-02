@@ -5,6 +5,11 @@ description: Specify and evaluate audio source separation for music stems, speec
 
 # Audio source separation
 
+Use [channel mapping](../audio-channel-mapping/SKILL.md) if a channel
+layout or route needs verification before scoring. Use
+[denoising evaluation](../audio-denoising-evaluation/SKILL.md) if the
+objective is noise attenuation with a target-loss check.
+
 1. **Define the targets.** Name the signals
    the separator must recover. Declare the
    mixture construction, reference taps,

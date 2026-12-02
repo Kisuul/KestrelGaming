@@ -11,6 +11,11 @@ Use for channel order or identity, WAVE speaker masks, planar routing, stereo or
 
 Consult [audio-sample-formats](../audio-sample-formats/SKILL.md) for decoded PCM and planar/interleaved representation, [audio-timebase-sync](../audio-timebase-sync/SKILL.md) for stream continuity and origin, [audio-resampling](../audio-resampling/SKILL.md) only when different sample rates are involved, [math-linear-algebra](../math-linear-algebra/SKILL.md) for matrix composition and rank, and [math-numerical-analysis](../math-numerical-analysis/SKILL.md) for cancellation and overflow. Use [math-verification](../math-verification/SKILL.md) for independent numerical test policy. Do not load the whole math core routinely.
 
+Use [Mid/Side analysis](../audio-mid-side-analysis/SKILL.md) to measure
+stereo width, polarity, or mono cancellation. Use
+[surround analysis](../audio-surround-analysis/SKILL.md) to check
+fold-down headroom and bass routing at the output tap.
+
 ## Engineering procedure
 
 1. **Determine what each channel means.** Distinguish a speaker position (FL, FR, FC, LFE, BL, BR, SL, SR, etc.), a discrete/unassigned PCM channel with no known speaker, and Mid/Side *signals* M and S. A two-channel buffer is not inherently stereo FL/FR; it can be dual mono, unspecified, binaural or unrelated signals. Decode the actual file/stream metadata first. Never invent channel assignments from channel count.

@@ -5,6 +5,11 @@ description: Measure audio noise power, signal-to-noise ratio, and SINAD. Use fo
 
 # Audio noise, SNR, and SINAD
 
+Use [power spectral density](../audio-power-spectral-density/SKILL.md)
+to integrate a declared noise band from density bins. Use
+[THD and THD+N](../audio-thd-thdn/SKILL.md) to distinguish harmonic
+distortion from the full residual in a single-tone test.
+
 1. **Declare the measurement.** Record whether the
    input is quiet or driven. Keep the stimulus or
    termination, tap, gain, units, capture interval, band,

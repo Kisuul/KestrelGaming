@@ -1,13 +1,22 @@
 ---
 name: audio-dsp-core
-description: Design, harden, refactor, or audit real-time audio analysis, energy detection, FFT preparation, sample timing, and shared DSP measurement contracts. Use before building meters, oscilloscopes, spectrum analyzers, waterfalls, or temporal signal analysis.
+description: Design and audit audio-analysis systems across capture, sample timing, FFT preparation, energy detection, measurement, and display. Use for shared DSP contracts or for work that spans several stages of the signal path.
 ---
 
 # Audio DSP core — measurements before visuals
 
 ## Activate when
 
-Use this skill for audio sample ingestion, analysis scheduling, shared numerical primitives, FFT/window inputs, energy/activity detectors, and the contract between DSP and display. It is intentionally independent of programming language, backend, UI framework, and audio project. Load only this skill at first; consult other specialized skills when their subject becomes relevant.
+Use this skill for audio sample ingestion, analysis scheduling, shared numerical primitives, FFT/window inputs, energy/activity detectors, and the contract between DSP and display. It is intentionally independent of programming language, backend, UI framework, and audio project.
+
+Use the [audio skill guide](references/SKILL_ROUTING.md) to select a
+specialist for a specific task. Open that skill directly when the
+measurement or problem is known. For system work, consult
+[timebase synchronization](../audio-timebase-sync/SKILL.md) when sample
+positions or clocks change, [real-time integration](../audio-realtime-integration/SKILL.md)
+when a callback or worker misses a deadline, and
+[reference validation](../audio-reference-validation/SKILL.md) when a
+result needs independent evidence.
 
 Before changing a target project, follow its own instructions and Kestrel's [verification](../../kestrel/VERIFICATION.md) and [permissions](../../kestrel/PERMISSIONS.md) guidance. A skill supplies method and context, **not** additional authority.
 

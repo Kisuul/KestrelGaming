@@ -5,6 +5,11 @@ description: Diagnose audio codec artifacts with presentation timing, aligned PC
 
 # Audio codec artifacts
 
+Check presentation trim before using
+[cross-correlation](../audio-cross-correlation/SKILL.md) to measure
+residual lag. Use [dropout detection](../audio-dropout-detection/SKILL.md)
+if source intervals may be missing or concealed in playback.
+
 1. **Fix the comparison domain.** Record the source, units,
    channels, codec, container, encoder and decoder settings,
    internal PCM format, and packet handling. Identify the

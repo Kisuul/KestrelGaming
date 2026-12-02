@@ -11,6 +11,11 @@ Load for STFT time-frequency displays, scrolling waterfalls, spectrogram axes an
 
 Read [the time-frequency and rendering contract](references/STFT_WATERFALL_CONTRACT.md) before choosing timestamp and color semantics.
 
+Use [visualization integrity](../audio-visualization-integrity/SKILL.md)
+for gap, zoom, and cursor behavior. Use
+[color scale design](../audio-color-scale-design/SKILL.md)
+for palettes, shared ranges, and display states.
+
 Consult [math-dimensional-analysis](../math-dimensional-analysis/SKILL.md) when checking sample-clock, seconds and frequency-axis conversions, and [math-verification](../math-verification/SKILL.md) when defining independent STFT timing and calibration comparisons. Load only the relevant procedure; a rectangular output array alone does not require matrix-algebra guidance. Frame placement, transform normalization, density units and rendering/gap semantics remain defined by the audio contracts.
 
 ## Procedure

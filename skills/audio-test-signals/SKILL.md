@@ -5,6 +5,11 @@ description: Design and verify digital audio stimuli with exact sample support. 
 
 # Audio test signals
 
+Use [DSP test fixtures](../audio-dsp-test-fixtures/SKILL.md) for reusable,
+sample-timed vectors and block-split checks. Use
+[impulse response](../audio-impulse-response/SKILL.md) when the stimulus
+feeds linear deconvolution.
+
 1. **Choose the stimulus.** Use a tone for scale or leakage,
    an impulse for timing, a mixture for interacting tones,
    or a sweep for broadband response. Use the shared bank

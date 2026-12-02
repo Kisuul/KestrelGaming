@@ -5,6 +5,11 @@ description: Detect audio onsets from positive spectral flux and weighted RMS ri
 
 # Audio onset detection
 
+Use [spectral descriptors](../audio-spectral-descriptors/SKILL.md)
+to verify the flux input. Use the sample-clocked novelty curve with
+[beat tracking](../audio-beat-tracking/SKILL.md) when the task needs a
+tempo or beat grid.
+
 1. **Define the event.** Specify what counts as a new attack. Decide how
    to label pitch changes, releases, and overlapping notes. For a digital
    test, record the first active sample. For music, state how listeners

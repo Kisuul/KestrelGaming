@@ -5,6 +5,10 @@ description: Measure an audio path's impulse response from a known impulse or pa
 
 # Audio impulse response
 
+Use [test signals](../audio-test-signals/SKILL.md) to construct a known
+excitation. Use [room acoustics](../audio-room-acoustics/SKILL.md) when
+a qualified response feeds a decay or early-energy measurement.
+
 1. **Name the measurement path.** Record both taps,
    the selected channels, and their scale and units.
    Establish a common sample grid. Keep the original

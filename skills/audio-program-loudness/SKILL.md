@@ -12,8 +12,9 @@ description: Measure or audit BS.1770 programme loudness in LUFS or LKFS for an 
 | Compare entire programmes, or check the loudness of a delivery segment | Integrated (I), with the two-stage gate |
 | Inspect a syllable, impact or other short event | Momentary (M), a 400 ms ungated rectangular window |
 | Follow the level of a phrase or scene | Short-term (S), a 3 s ungated rectangular window |
-| Check whether samples or the reconstructed waveform can clip | Sample peak or true peak, even when I meets target |
-| Measure the spread of levels over a programme | Loudness Range (LRA), a separate Tech 3342 analysis |
+| Report stored maxima or estimate overshoot between samples | [Sample peak](../audio-sample-peak/SKILL.md) or [true peak](../audio-true-peak/SKILL.md), respectively |
+| Locate plateaus at the rails or runs above a reference | [Clipping detection](../audio-clipping-detection/SKILL.md) at the declared tap |
+| Measure the spread of levels over a programme | [Loudness Range (LRA)](../audio-loudness-range/SKILL.md), a separate Tech 3342 analysis |
 
 LUFS and LKFS report the same absolute value. Use LU for a difference from a
 stated reference or between readings. Apply the −23 LUFS target only when the

@@ -16,6 +16,8 @@ description: Capture or audit audio waveforms on a sample clock and preserve rec
    or overlap at the expected and observed sample positions. Use a fresh
    epoch after a discontinuity.
    [Timebase](../audio-timebase-sync/SKILL.md) · [Capture contract](references/OSCILLOSCOPE_CONTRACT.md#capture-on-the-sample-clock)
+   Use [scope triggering](../audio-scope-triggering/SKILL.md) when an
+   edge or holdoff decision selects the capture interval.
 3. **Check history before changing the display.** Follow the ingest cursor
    through every capture end in the block. Take the snapshot while its
    samples remain in history. A render pass can skip or redraw a snapshot
@@ -27,6 +29,8 @@ description: Capture or audit audio waveforms on a sample clock and preserve rec
    display interpolation. Use a resampling method when the output needs a
    new audio sample grid.
    [Display projection](references/OSCILLOSCOPE_CONTRACT.md#display-projection)
+   Use [visualization integrity](../audio-visualization-integrity/SKILL.md)
+   to check gaps and cursor coordinates as the viewport changes.
 5. **Locate a lost transient.** Probe the tap with a known short pulse.
    Check its sample index in the raw capture, then check the extrema in
    its column. Replay with different callback splits and display widths.

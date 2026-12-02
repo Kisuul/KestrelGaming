@@ -5,6 +5,10 @@ description: Measure EDT, T20, T30, C50, C80, and D50 from a qualified band-limi
 
 # Room acoustics
 
+Use [impulse response](../audio-impulse-response/SKILL.md) if you
+need to recover the response or qualify the direct arrival before
+estimating room decay.
+
 1. **Identify the measurement.** Record the source
    and receiver positions, their orientations, and
    the room condition. Keep the band, gain, and

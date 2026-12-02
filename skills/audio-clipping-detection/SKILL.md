@@ -5,6 +5,10 @@ description: Detect and audit integer PCM rail contacts, rail plateaus, and floa
 
 # Audio clipping detection
 
+Use [sample peak](../audio-sample-peak/SKILL.md) to report the largest
+stored sample and its position. Use [true peak](../audio-true-peak/SKILL.md)
+to estimate overshoot between samples.
+
 1. **Identify the tap and numeric domain.** Record channel IDs, clock,
    epoch, sample rate, units, and observed sample span. For integer PCM,
    unpack the valid codes and use the two signed rails. For float PCM,

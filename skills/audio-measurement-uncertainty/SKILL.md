@@ -5,6 +5,11 @@ description: Build and review audio measurement uncertainty budgets. Use for abs
 
 # Audio measurement uncertainty
 
+Use [microphone calibration](../audio-microphone-calibration/SKILL.md)
+to establish the calibration inputs to a pressure budget. Use
+[reference validation](../audio-reference-validation/SKILL.md) when the
+processing method needs an independent check.
+
 1. **Define the measurand.** State the
    estimator, tap, reference, support,
    and conditions. Apply justified

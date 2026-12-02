@@ -34,3 +34,6 @@ description: Estimate tempo and align musical beats on a sample-clocked novelty 
    errors alongside tempo and match counts.
    [Evaluation](references/BEAT_TRACKING_CONTRACT.md#evaluation) ·
    [Fixtures](../../tests/fixtures/AUDIO_BEAT_TRACKING_GOLDENS.md)
+
+Use [rhythm analysis](../audio-rhythm-analysis/SKILL.md) if the task
+needs subdivision or swing measurements relative to the qualified beat grid.

@@ -5,6 +5,11 @@ description: Preserve sample support through offline audio decoding, chunked fil
 
 # Audio offline analysis
 
+Use [timebase synchronization](../audio-timebase-sync/SKILL.md) when
+chunks and crops must retain exact source coordinates. Use
+[codec artifacts](../audio-codec-artifacts/SKILL.md) if a discrepancy
+starts at the presentation boundary of decoded audio.
+
 1. **Declare the record.** Identify the
    source, decoder, trim, sample clock,
    channels, and requested interval.

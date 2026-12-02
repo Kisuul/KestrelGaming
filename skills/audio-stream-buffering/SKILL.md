@@ -11,6 +11,10 @@ Use for audio buffering, frame FIFO/ring buffers, callback blocks, producer-cons
 
 Load [audio-timebase-sync](../audio-timebase-sync/SKILL.md) for exact sample epochs and external device clocks; [audio-channel-mapping](../audio-channel-mapping/SKILL.md) for channel identity; [audio-sample-formats](../audio-sample-formats/SKILL.md) for PCM frame/byte accounting; [audio-resampling](../audio-resampling/SKILL.md) when producers/consumers run at **different sample rates**. Reuse [math-dimensional-analysis](../math-dimensional-analysis/SKILL.md), [math-numerical-analysis](../math-numerical-analysis/SKILL.md), and [math-verification](../math-verification/SKILL.md) selectively for rate arithmetic, bounds and independent oracles. Do not duplicate the general math core.
 
+Use [real-time integration](../audio-realtime-integration/SKILL.md)
+to measure callback deadlines and the effects of analysis-worker stalls
+on the intended host.
+
 ## Engineering procedure
 
 1. **Describe the boundary and clocks.** Declare capture/source versus decoded versus output/playback clocks; sample rate as exact rational Hz, channel count and meaning, frame representation (planar/interleaved), stream epoch and integer sample origin. Define producer and consumer ownership. Byte count, sample count and sample-**frame** count are not interchangeable. A ring FIFO itself does not reconcile drifting hardware clocks or resample channels.

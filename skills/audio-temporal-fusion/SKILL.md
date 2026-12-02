@@ -5,6 +5,11 @@ description: Associate compatible audio-event estimates on a common sample clock
 
 # Audio temporal fusion
 
+Use [timebase synchronization](../audio-timebase-sync/SKILL.md) when
+event times must be mapped to a common clock. Use
+[event segmentation](../audio-event-segmentation/SKILL.md) if the
+inputs still need feature-change boundaries.
+
 1. **Declare the event and sources.** Name the event each
    contributor estimates and the run it belongs to. Keep source,
    tap, epoch, event ID, revision, and input support. Keep

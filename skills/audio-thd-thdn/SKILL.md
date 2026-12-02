@@ -5,6 +5,11 @@ description: Measure audio harmonic distortion and in-band residual power. Use f
 
 # Audio THD and THD+N
 
+Use [test signals](../audio-test-signals/SKILL.md) for a coherent
+single-tone stimulus. Use [intermodulation](../audio-intermodulation/SKILL.md)
+when the required distortion measure comes from interactions between
+two tones.
+
 1. **Declare the measurement.** Record the tap, channel,
    sample rate, capture interval, stimulus frequency and
    level, weighting, band, and DC policy. For the coherent
