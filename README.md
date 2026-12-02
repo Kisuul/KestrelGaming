@@ -72,7 +72,8 @@ and synchronize through the authorized Git workflow. Report local-only state hon
 
 ## Validate
 
-Python 3.9+ and its standard library are sufficient:
+Use CPython 3.12 and its standard library for full repository validation.
+This matches the interpreter pinned in CI.
 
 ```sh
 python3 tools/validate_seed.py
